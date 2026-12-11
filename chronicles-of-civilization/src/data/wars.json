@@ -1,0 +1,1664 @@
+[
+  {
+    "id": 1,
+    "name": "Franco-Spanish War",
+    "type": 1,
+    "startYear": 1823,
+    "endYear": 1823,
+    "participants": [
+      "Spain",
+      "France"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 4,
+    "name": "First Russo-Turkish",
+    "type": 1,
+    "startYear": 1828,
+    "endYear": 1829,
+    "participants": [
+      "Ottoman Empire",
+      "Russia"
+    ],
+    "whereFoughtCode": 11,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 130000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 7,
+    "name": "Mexican-American",
+    "type": 1,
+    "startYear": 1846,
+    "endYear": 1847,
+    "participants": [
+      "Mexico",
+      "United States of America"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 19283,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 10,
+    "name": "Austro-Sardinian",
+    "type": 1,
+    "startYear": 1848,
+    "endYear": 1848,
+    "participants": [
+      "Tuscany",
+      "Italy",
+      "Austria",
+      "Modena"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 7527,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 13,
+    "name": "First Schleswig-Holstein",
+    "type": 1,
+    "startYear": 1848,
+    "endYear": 1848,
+    "participants": [
+      "Prussia",
+      "Denmark"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 6000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 16,
+    "name": "Roman Republic",
+    "type": 1,
+    "startYear": 1849,
+    "endYear": 1849,
+    "participants": [
+      "France",
+      "Two Sicilies",
+      "Austria",
+      "Papal States"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 2600,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 19,
+    "name": "La Plata",
+    "type": 1,
+    "startYear": 1851,
+    "endYear": 1852,
+    "participants": [
+      "Argentina",
+      "Brazil"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1300,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 22,
+    "name": "Crimean",
+    "type": 1,
+    "startYear": 1853,
+    "endYear": 1856,
+    "participants": [
+      "Turkey",
+      "Italy",
+      "France",
+      "United Kingdom",
+      "Russia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 264200,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 25,
+    "name": "Anglo-Persian",
+    "type": 1,
+    "startYear": 1856,
+    "endYear": 1857,
+    "participants": [
+      "United Kingdom",
+      "Iran"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 2000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 28,
+    "name": "Italian Unification",
+    "type": 1,
+    "startYear": 1859,
+    "endYear": 1859,
+    "participants": [
+      "Sardinia/Piedmont",
+      "Austria",
+      "France"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 22500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 31,
+    "name": "First Spanish-Moroccan",
+    "type": 1,
+    "startYear": 1859,
+    "endYear": 1860,
+    "participants": [
+      "Morocco",
+      "Spain"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 10000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 34,
+    "name": "Italian-Roman",
+    "type": 1,
+    "startYear": 1860,
+    "endYear": 1860,
+    "participants": [
+      "Sardinia/Piedmont",
+      "Papal States"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 37,
+    "name": "Neapolitan",
+    "type": 1,
+    "startYear": 1860,
+    "endYear": 1861,
+    "participants": [
+      "Two Sicilies",
+      "Sardinia/Piedmont"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 40,
+    "name": "Franco-Mexican",
+    "type": 1,
+    "startYear": 1862,
+    "endYear": 1867,
+    "participants": [
+      "Mexico",
+      "France"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 20000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 43,
+    "name": "Ecuadorian-Colombian",
+    "type": 1,
+    "startYear": 1863,
+    "endYear": 1863,
+    "participants": [
+      "Colombia",
+      "Ecuador"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 46,
+    "name": "Second Schleswig-Holstein",
+    "type": 1,
+    "startYear": 1864,
+    "endYear": 1864,
+    "participants": [
+      "Germany",
+      "Denmark",
+      "Austria"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 4481,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 49,
+    "name": "Lopez",
+    "type": 1,
+    "startYear": 1865,
+    "endYear": 1870,
+    "participants": [
+      "Argentina",
+      "Paraguay",
+      "Brazil"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 310000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 52,
+    "name": "Naval War",
+    "type": 1,
+    "startYear": 1865,
+    "endYear": 1866,
+    "participants": [
+      "Chile",
+      "Peru",
+      "Spain"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 55,
+    "name": "Seven Weeks",
+    "type": 1,
+    "startYear": 1866,
+    "endYear": 1866,
+    "participants": [
+      "Italy",
+      "Hesse Grand Ducal",
+      "Wuerttemburg",
+      "Bavaria",
+      "Austria",
+      "Germany",
+      "Mecklenburg Schwerin",
+      "Hesse Electoral",
+      "Saxony",
+      "Baden",
+      "Hanover"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 44100,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 58,
+    "name": "Franco-Prussian",
+    "type": 1,
+    "startYear": 1870,
+    "endYear": 1870,
+    "participants": [
+      "Wuerttemburg",
+      "Baden",
+      "Germany",
+      "Bavaria",
+      "France"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 204313,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 60,
+    "name": "First Central American",
+    "type": 1,
+    "startYear": 1876,
+    "endYear": 1876,
+    "participants": [
+      "Guatemala",
+      "El Salvador"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 4000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 61,
+    "name": "Second Russo-Turkish",
+    "type": 1,
+    "startYear": 1877,
+    "endYear": 1878,
+    "participants": [
+      "Turkey",
+      "Russia"
+    ],
+    "whereFoughtCode": 11,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 285000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 64,
+    "name": "War of the Pacific",
+    "type": 1,
+    "startYear": 1879,
+    "endYear": 1883,
+    "participants": [
+      "Chile",
+      "Peru",
+      "Bolivia"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 13868,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 65,
+    "name": "Conquest of Egypt",
+    "type": 1,
+    "startYear": 1882,
+    "endYear": 1882,
+    "participants": [
+      "Egypt",
+      "United Kingdom"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 10079,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 67,
+    "name": "Sino-French",
+    "type": 1,
+    "startYear": 1884,
+    "endYear": 1885,
+    "participants": [
+      "France",
+      "China"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 12100,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 70,
+    "name": "Second Central American",
+    "type": 1,
+    "startYear": 1885,
+    "endYear": 1885,
+    "participants": [
+      "El Salvador",
+      "Guatemala"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 73,
+    "name": "First Sino-Japanese",
+    "type": 1,
+    "startYear": 1894,
+    "endYear": 1895,
+    "participants": [
+      "China",
+      "Japan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 15000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 76,
+    "name": "Greco-Turkish",
+    "type": 1,
+    "startYear": 1897,
+    "endYear": 1897,
+    "participants": [
+      "Greece",
+      "Turkey"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 2000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 79,
+    "name": "Spanish-American",
+    "type": 1,
+    "startYear": 1898,
+    "endYear": 1898,
+    "participants": [
+      "Spain",
+      "United States of America"
+    ],
+    "whereFoughtCode": 13,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 3685,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 82,
+    "name": "Boxer Rebellion",
+    "type": 1,
+    "startYear": 1900,
+    "endYear": 1900,
+    "participants": [
+      "Russia",
+      "Japan",
+      "United States of America",
+      "China",
+      "United Kingdom",
+      "France"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 3003,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 83,
+    "name": "Sino-Russian",
+    "type": 1,
+    "startYear": 1900,
+    "endYear": 1900,
+    "participants": [
+      "Russia",
+      "China"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 4000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 85,
+    "name": "Russo-Japanese",
+    "type": 1,
+    "startYear": 1904,
+    "endYear": 1905,
+    "participants": [
+      "Japan",
+      "Russia"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 151831,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 88,
+    "name": "Third Central American",
+    "type": 1,
+    "startYear": 1906,
+    "endYear": 1906,
+    "participants": [
+      "Honduras",
+      "El Salvador",
+      "Guatemala"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 91,
+    "name": "Fourth Central American",
+    "type": 1,
+    "startYear": 1907,
+    "endYear": 1907,
+    "participants": [
+      "Nicaragua",
+      "El Salvador",
+      "Honduras"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 94,
+    "name": "Second Spanish-Moroccan",
+    "type": 1,
+    "startYear": 1909,
+    "endYear": 1910,
+    "participants": [
+      "Spain",
+      "Morocco"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 10000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 97,
+    "name": "Italian-Turkish",
+    "type": 1,
+    "startYear": 1911,
+    "endYear": 1912,
+    "participants": [
+      "Italy",
+      "Turkey"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 20000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 100,
+    "name": "First Balkan",
+    "type": 1,
+    "startYear": 1912,
+    "endYear": 1913,
+    "participants": [
+      "Turkey",
+      "Greece",
+      "Bulgaria",
+      "Yugoslavia"
+    ],
+    "whereFoughtCode": 11,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 82000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 103,
+    "name": "Second Balkan",
+    "type": 1,
+    "startYear": 1913,
+    "endYear": 1913,
+    "participants": [
+      "Turkey",
+      "Yugoslavia",
+      "Greece",
+      "Bulgaria",
+      "Romania"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 60500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 106,
+    "name": "World War I",
+    "type": 1,
+    "startYear": 1914,
+    "endYear": 1918,
+    "participants": [
+      "Yugoslavia",
+      "Russia",
+      "Bulgaria",
+      "United Kingdom",
+      "Japan",
+      "Portugal",
+      "Turkey",
+      "Belgium",
+      "Germany",
+      "Greece",
+      "Romania",
+      "Austria-Hungary",
+      "France",
+      "Italy",
+      "United States of America"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 8578031,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 107,
+    "name": "Estonian Liberation",
+    "type": 1,
+    "startYear": 1918,
+    "endYear": 1920,
+    "participants": [
+      "Estonia",
+      "Finland",
+      "Russia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 11750,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 108,
+    "name": "Latvian Liberation",
+    "type": 1,
+    "startYear": 1918,
+    "endYear": 1919,
+    "participants": [
+      "Germany",
+      "Russia",
+      "Estonia",
+      "Latvia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 8,
+    "battleDeaths": 13246,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 109,
+    "name": "Russo-Polish",
+    "type": 1,
+    "startYear": 1919,
+    "endYear": 1920,
+    "participants": [
+      "Russia",
+      "Poland"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 100000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 112,
+    "name": "Hungarian Adversaries",
+    "type": 1,
+    "startYear": 1919,
+    "endYear": 1919,
+    "participants": [
+      "Hungary",
+      "Czechoslovakia",
+      "Romania"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 11000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 115,
+    "name": "Second Greco-Turkish",
+    "type": 1,
+    "startYear": 1919,
+    "endYear": 1922,
+    "participants": [
+      "Turkey",
+      "Greece"
+    ],
+    "whereFoughtCode": 11,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 50000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 116,
+    "name": "Franco-Turkish",
+    "type": 1,
+    "startYear": 1919,
+    "endYear": 1921,
+    "participants": [
+      "Turkey",
+      "France"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 3,
+    "battleDeaths": 40000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 117,
+    "name": "Lithuanian-Polish",
+    "type": 1,
+    "startYear": 1920,
+    "endYear": 1920,
+    "participants": [
+      "Lithuania",
+      "Poland"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 118,
+    "name": "Manchurian",
+    "type": 1,
+    "startYear": 1929,
+    "endYear": 1929,
+    "participants": [
+      "USSR",
+      "China"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 3200,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 121,
+    "name": "Second Sino-Japanese",
+    "type": 1,
+    "startYear": 1931,
+    "endYear": 1933,
+    "participants": [
+      "Japan",
+      "China"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 60000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 124,
+    "name": "Chaco",
+    "type": 1,
+    "startYear": 1932,
+    "endYear": 1935,
+    "participants": [
+      "Bolivia",
+      "Paraguay"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 92661,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 125,
+    "name": "Saudi-Yemeni",
+    "type": 1,
+    "startYear": 1934,
+    "endYear": 1934,
+    "participants": [
+      "Saudi Arabia",
+      "Yemen Arab Republic"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 2100,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 127,
+    "name": "Conquest of Ethiopia",
+    "type": 1,
+    "startYear": 1935,
+    "endYear": 1936,
+    "participants": [
+      "Italy",
+      "Ethiopia"
+    ],
+    "whereFoughtCode": 4,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 20000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 130,
+    "name": "Third Sino-Japanese",
+    "type": 1,
+    "startYear": 1937,
+    "endYear": 1941,
+    "participants": [
+      "China",
+      "Japan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1000000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 133,
+    "name": "Changkufeng",
+    "type": 1,
+    "startYear": 1938,
+    "endYear": 1938,
+    "participants": [
+      "USSR",
+      "Japan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1726,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 136,
+    "name": "Nomonhan",
+    "type": 1,
+    "startYear": 1939,
+    "endYear": 1939,
+    "participants": [
+      "USSR",
+      "Mongolia",
+      "Japan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 28000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 139,
+    "name": "World War II",
+    "type": 1,
+    "startYear": 1941,
+    "endYear": 1945,
+    "participants": [
+      "Hungary",
+      "Belgium",
+      "France",
+      "Yugoslavia",
+      "Finland",
+      "Norway",
+      "Canada",
+      "United States of America",
+      "United Kingdom",
+      "Netherlands",
+      "Italy",
+      "Romania",
+      "Bulgaria",
+      "Greece",
+      "Brazil",
+      "Australia",
+      "New Zealand",
+      "USSR",
+      "Germany",
+      "Poland",
+      "Japan",
+      "Mongolia",
+      "China",
+      "South Africa",
+      "Ethiopia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 16634907,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 142,
+    "name": "Russo-Finnish",
+    "type": 1,
+    "startYear": 1939,
+    "endYear": 1940,
+    "participants": [
+      "Finland",
+      "USSR"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 151798,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 145,
+    "name": "Franco-Thai",
+    "type": 1,
+    "startYear": 1940,
+    "endYear": 1941,
+    "participants": [
+      "France",
+      "Thailand"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1400,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 147,
+    "name": "First Kashmir",
+    "type": 1,
+    "startYear": 1947,
+    "endYear": 1949,
+    "participants": [
+      "India",
+      "Pakistan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 3500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 148,
+    "name": "Arab-Israeli",
+    "type": 1,
+    "startYear": 1948,
+    "endYear": 1948,
+    "participants": [
+      "Israel",
+      "Egypt",
+      "Syria",
+      "Lebanon",
+      "Jordan",
+      "Iraq"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 8000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 151,
+    "name": "Korean",
+    "type": 1,
+    "startYear": 1950,
+    "endYear": 1953,
+    "participants": [
+      "China",
+      "Belgium",
+      "Canada",
+      "Colombia",
+      "United Kingdom",
+      "Netherlands",
+      "Greece",
+      "France",
+      "Turkey",
+      "Philippines",
+      "Thailand",
+      "North Korea",
+      "Ethiopia",
+      "Australia",
+      "South Korea",
+      "United States of America"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 6,
+    "battleDeaths": 910084,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 153,
+    "name": "Off-shore Islands",
+    "type": 1,
+    "startYear": 1954,
+    "endYear": 1955,
+    "participants": [
+      "China",
+      "Taiwan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 2370,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 155,
+    "name": "Sinai War",
+    "type": 1,
+    "startYear": 1956,
+    "endYear": 1956,
+    "participants": [
+      "France",
+      "Israel",
+      "Egypt",
+      "United Kingdom"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 3221,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 156,
+    "name": "Soviet Invasion of Hungary",
+    "type": 1,
+    "startYear": 1956,
+    "endYear": 1956,
+    "participants": [
+      "Hungary",
+      "USSR"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 2426,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 158,
+    "name": "IfniWar",
+    "type": 1,
+    "startYear": 1958,
+    "endYear": 1958,
+    "participants": [
+      "France",
+      "Spain",
+      "Morocco"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1122,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 159,
+    "name": "Taiwan Straits",
+    "type": 1,
+    "startYear": 1958,
+    "endYear": 1958,
+    "participants": [
+      "China (PRC)",
+      "Taiwan (ROC)"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 1800,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 160,
+    "name": "Assam",
+    "type": 1,
+    "startYear": 1962,
+    "endYear": 1962,
+    "participants": [
+      "India",
+      "China (PRC)"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1853,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 163,
+    "name": "Vietnam War, Phase 2",
+    "type": 1,
+    "startYear": 1965,
+    "endYear": 1973,
+    "participants": [
+      "United States of America",
+      "Cambodia",
+      "South Korea",
+      "Philippines",
+      "South Vietnam",
+      "Vietnam",
+      "Thailand",
+      "Australia"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 1021442,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 166,
+    "name": "Second Kashmir",
+    "type": 1,
+    "startYear": 1965,
+    "endYear": 1965,
+    "participants": [
+      "India",
+      "Pakistan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 7061,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 169,
+    "name": "Six Day War",
+    "type": 1,
+    "startYear": 1967,
+    "endYear": 1967,
+    "participants": [
+      "Israel",
+      "Egypt",
+      "Jordan",
+      "Syria"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 19600,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 170,
+    "name": "Second Laotian, Phase 2",
+    "type": 1,
+    "startYear": 1968,
+    "endYear": 1973,
+    "participants": [
+      "United States of America",
+      "Thailand",
+      "Laos",
+      "Vietnam"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 13875,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 172,
+    "name": "War of Attrition",
+    "type": 1,
+    "startYear": 1969,
+    "endYear": 1970,
+    "participants": [
+      "Egypt",
+      "Israel"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 5368,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 175,
+    "name": "Football War",
+    "type": 1,
+    "startYear": 1969,
+    "endYear": 1969,
+    "participants": [
+      "Honduras",
+      "El Salvador"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 1900,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 176,
+    "name": "Communist Coalition",
+    "type": 1,
+    "startYear": 1970,
+    "endYear": 1971,
+    "participants": [
+      "Vietnam",
+      "United States of America",
+      "Cambodia",
+      "South Vietnam"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 4,
+    "battleDeaths": 6525,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 178,
+    "name": "Bangladesh",
+    "type": 1,
+    "startYear": 1971,
+    "endYear": 1971,
+    "participants": [
+      "India",
+      "Pakistan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 11223,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 181,
+    "name": "Yom Kippur War",
+    "type": 1,
+    "startYear": 1973,
+    "endYear": 1973,
+    "participants": [
+      "Egypt",
+      "Saudi Arabia",
+      "Israel",
+      "Jordan",
+      "Syria",
+      "Iraq"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 14439,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 184,
+    "name": "Turco-Cypriot",
+    "type": 1,
+    "startYear": 1974,
+    "endYear": 1974,
+    "participants": [
+      "Turkey",
+      "Cyprus"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 1500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 186,
+    "name": "War over Angola",
+    "type": 1,
+    "startYear": 1975,
+    "endYear": 1976,
+    "participants": [
+      "Cuba",
+      "South Africa",
+      "Democratic Republic of the Congo",
+      "Angola"
+    ],
+    "whereFoughtCode": 4,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 2700,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 187,
+    "name": "Second Ogaden War, Phase 2",
+    "type": 1,
+    "startYear": 1977,
+    "endYear": 1978,
+    "participants": [
+      "Ethiopia",
+      "Cuba",
+      "Somalia"
+    ],
+    "whereFoughtCode": 4,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 10500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 189,
+    "name": "Vietnamese-Cambodian",
+    "type": 1,
+    "startYear": 1977,
+    "endYear": 1979,
+    "participants": [
+      "Vietnam",
+      "Cambodia"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 8000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 190,
+    "name": "Ugandian-Tanzanian",
+    "type": 1,
+    "startYear": 1978,
+    "endYear": 1979,
+    "participants": [
+      "Uganda",
+      "Tanzania",
+      "Libya"
+    ],
+    "whereFoughtCode": 4,
+    "initiatorCode": 1,
+    "outcomeCode": 2,
+    "battleDeaths": 3000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 193,
+    "name": "Sino-Vietnamese Punitive",
+    "type": 1,
+    "startYear": 1979,
+    "endYear": 1979,
+    "participants": [
+      "China",
+      "Vietnam"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 21000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 199,
+    "name": "Iran-Iraq",
+    "type": 1,
+    "startYear": 1980,
+    "endYear": 1988,
+    "participants": [
+      "Iraq",
+      "Iran"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 1250000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 202,
+    "name": "Falkland Islands",
+    "type": 1,
+    "startYear": 1982,
+    "endYear": 1982,
+    "participants": [
+      "United Kingdom",
+      "Argentina"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1001,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 205,
+    "name": "War over Lebanon",
+    "type": 1,
+    "startYear": 1982,
+    "endYear": 1982,
+    "participants": [
+      "Israel",
+      "Syria"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 1655,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 207,
+    "name": "War over the Aouzou Strip",
+    "type": 1,
+    "startYear": 1986,
+    "endYear": 1987,
+    "participants": [
+      "Chad",
+      "Libya"
+    ],
+    "whereFoughtCode": 18,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 8000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 208,
+    "name": "Sino-Vietnamese Border War",
+    "type": 1,
+    "startYear": 1987,
+    "endYear": 1987,
+    "participants": [
+      "Vietnam",
+      "China"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 6,
+    "battleDeaths": 4000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 211,
+    "name": "Gulf War",
+    "type": 1,
+    "startYear": 1990,
+    "endYear": 1991,
+    "participants": [
+      "Kuwait",
+      "United States of America",
+      "Canada",
+      "United Kingdom",
+      "Italy",
+      "Morocco",
+      "Iraq",
+      "Egypt",
+      "Oman",
+      "France",
+      "United Arab Emirates",
+      "Qatar",
+      "Saudi Arabia",
+      "Syria"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 41466,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 215,
+    "name": "Bosnian Independence",
+    "type": 1,
+    "startYear": 1992,
+    "endYear": 1992,
+    "participants": [
+      "Croatia",
+      "Bosnia",
+      "Yugoslavia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 5240,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 216,
+    "name": "Azeri-Armenian",
+    "type": 1,
+    "startYear": 1993,
+    "endYear": 1994,
+    "participants": [
+      "Azerbaijan",
+      "Armenia"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 2,
+    "outcomeCode": 2,
+    "battleDeaths": 14000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 217,
+    "name": "Cenepa Valley",
+    "type": 1,
+    "startYear": 1995,
+    "endYear": 1995,
+    "participants": [
+      "Ecuador",
+      "Peru"
+    ],
+    "whereFoughtCode": 1,
+    "initiatorCode": 1,
+    "outcomeCode": 3,
+    "battleDeaths": 1500,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 219,
+    "name": "Badme Border",
+    "type": 1,
+    "startYear": 1998,
+    "endYear": 2000,
+    "participants": [
+      "Eritrea",
+      "Ethiopia"
+    ],
+    "whereFoughtCode": 4,
+    "initiatorCode": 1,
+    "outcomeCode": 6,
+    "battleDeaths": 120000,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 221,
+    "name": "War for Kosovo",
+    "type": 1,
+    "startYear": 1999,
+    "endYear": 1999,
+    "participants": [
+      "Turkey",
+      "Italy",
+      "United Kingdom",
+      "United States of America",
+      "Netherlands",
+      "France",
+      "Yugoslavia",
+      "Germany"
+    ],
+    "whereFoughtCode": 2,
+    "initiatorCode": 1,
+    "outcomeCode": 1,
+    "battleDeaths": 5002,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 223,
+    "name": "Kargil War",
+    "type": 1,
+    "startYear": 1999,
+    "endYear": 1999,
+    "participants": [
+      "India",
+      "Pakistan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 1,
+    "battleDeaths": 1172,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 225,
+    "name": "Invasion of Afghanistan",
+    "type": 1,
+    "startYear": 2001,
+    "endYear": 2001,
+    "participants": [
+      "Canada",
+      "France",
+      "United Kingdom",
+      "United States of America",
+      "Australia",
+      "Afghanistan"
+    ],
+    "whereFoughtCode": 7,
+    "initiatorCode": 2,
+    "outcomeCode": 4,
+    "battleDeaths": 4002,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  },
+  {
+    "id": 227,
+    "name": "Invasion of Iraq",
+    "type": 1,
+    "startYear": 2003,
+    "endYear": 2003,
+    "participants": [
+      "Australia",
+      "United Kingdom",
+      "United States of America",
+      "Iraq"
+    ],
+    "whereFoughtCode": 6,
+    "initiatorCode": 1,
+    "outcomeCode": 4,
+    "battleDeaths": 7173,
+    "source": "Correlates of War Inter-State War Data v4.0"
+  }
+]

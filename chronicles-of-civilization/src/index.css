@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0a0d13;
+    color: #f4ede0;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-title {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.04em;
+  }
+}
+
+/* Custom scrollbars for historical archives look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #10141d;
+}
+::-webkit-scrollbar-thumb {
+  background: #394760;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a059;
+}
+
+/* Custom Leaflet Dark/Parchment Map Styling */
+.leaflet-container {
+  background: #0a0d13 !important;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.leaflet-control-zoom {
+  border: 1px solid rgba(212, 175, 55, 0.3) !important;
+  background: rgba(16, 20, 29, 0.9) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 6px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6) !important;
+}
+
+.leaflet-control-zoom a {
+  background: rgba(16, 20, 29, 0.9) !important;
+  color: #dac39a !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+  font-size: 16px !important;
+  line-height: 28px !important;
+  transition: all 0.2s ease;
+}
+
+.leaflet-control-zoom a:hover {
+  background: rgba(212, 175, 55, 0.2) !important;
+  color: #f4ede0 !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(10, 13, 19, 0.8) !important;
+  color: #9b743e !important;
+  font-size: 10px !important;
+  border-top-left-radius: 4px;
+}
+
+.leaflet-control-attribution a {
+  color: #c5a059 !important;
+}
+
+/* Map label styling */
+.history-map-label {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #f4ede0;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  text-shadow: 0 0 4px #000, 0 0 8px #000, 0 0 12px #000;
+  pointer-events: none;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Battle marker pulse */
+@keyframes battle-pulse {
+  0% { transform: scale(1); filter: drop-shadow(0 0 2px rgba(220, 38, 38, 0.6)); }
+  50% { transform: scale(1.15); filter: drop-shadow(0 0 8px rgba(220, 38, 38, 0.9)); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 2px rgba(220, 38, 38, 0.6)); }
+}
+
+.battle-pulse-anim {
+  animation: battle-pulse 2s infinite ease-in-out;
+}
+
+.cow-incident-marker {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  background: rgba(7, 89, 133, 0.9) !important;
+  border: 1px solid rgba(125, 211, 252, 0.9) !important;
+  border-radius: 50%;
+  color: #e0f2fe;
+  font-size: 14px;
+  line-height: 1;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.55);
+}
+
+/* Gold border glow */
+.gold-border-glow {
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.25), inset 0 0 10px rgba(212, 175, 55, 0.05);
+}
+
+/* Google Maps containment: keep Google's internal panes/controls inside the map workspace. */
+.google-map-host {
+  position: relative;
+  isolation: isolate;
+  contain: layout paint;
+}
+
+.google-map-host > .gm-style {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+}
+
+.google-map-host .gm-style-mtc,
+.google-map-host .gm-bundled-control,
+.google-map-host .gm-control-active,
+.google-map-host .gm-fullscreen-control {
+  z-index: 10 !important;
+}
