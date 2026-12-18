@@ -22,15 +22,80 @@ export const EVENTS: Record<string, HistoricalEvent> = {
     id: 'the_hijra_622',
     name: 'The Hijra (Migration to Medina)',
     year: 622,
-    dateString: 'September 622 CE',
-    locationName: 'Mecca to Yathrib (Medina), Arabian Peninsula',
+    dateString: 'September 622 CE (Rabi al-Awwal 1 AH)',
+    locationName: 'Makkah to Yathrib (Madinah), Arabian Peninsula',
     coordinates: [24.467, 39.611],
-    participants: ['Prophet Muhammad', 'Abu Bakr', 'Early Muslim Emigrants (Muhajirun)'],
-    polityIds: ['rashidun_caliphate'],
-    description: 'The journey of the Islamic prophet Muhammad and his followers from Mecca to Yathrib (renamed Medina) to escape persecution by the Quraysh leadership, marked as year 1 of the Islamic lunar calendar (AH 1).',
-    historicalSignificance: 'Marked the transition of the early Islamic movement from an oppressed religious minority into a sovereign sociopolitical community (Ummah) bound by the Constitution of Medina, establishing the institutional foundation for the rapid emergence of the Caliphate.',
+    participants: ['Prophet Muhammad ﷺ', 'Abu Bakr (RA)', 'Early Muslim Emigrants (Muhajirun)', 'Medinese Hosts (Ansar)'],
+    rulerIds: ['prophet_muhammad', 'ruler_Q334923'],
+    polityIds: ['first_islamic_state', 'rashidun_caliphate'],
+    description: 'The migration of Prophet Muhammad ﷺ, accompanied by Abu Bakr (RA) and early Muslims, from Makkah to Yathrib (renamed Madinah) following sustained Quraysh persecution; dated as Year 1 of the Islamic Hijri calendar (AH 1).',
+    historicalSignificance: 'Marked the transition of the early Muslim community from a persecuted religious minority in Makkah into an organized moral, religious, and political community (Ummah) in Madinah.',
     category: 'religious',
-    sourceIds: ['cambridge_medieval_hist', 'britannica_academic']
+    sourceIds: ['quran_primary_context', 'sirah_maghazi_tradition', 'cambridge_history_islam_rise', 'britannica_muhammad']
+  },
+
+  'constitution_of_madinah_622': {
+    id: 'constitution_of_madinah_622',
+    name: 'Constitution (Covenant) of Madinah',
+    year: 622,
+    dateString: 'c. 622 CE (Early Medinan Period)',
+    locationName: 'Madinah (Yathrib), Hejaz',
+    coordinates: [24.4672, 39.6111],
+    participants: ['Prophet Muhammad ﷺ', 'Muhajirun', 'Aws and Khazraj (Ansar)', 'Jewish and Allied Clans of Madinah'],
+    rulerIds: ['prophet_muhammad'],
+    polityIds: ['first_islamic_state'],
+    description: 'Early covenant (Sahifat al-Madinah) preserved in Ibn Ishaq and Abu Ubayd regulating mutual security, legal responsibility, religious freedom for Jewish signatory tribes, and arbitration of disputes in Madinah.',
+    historicalSignificance: 'Formally articulated civic and mutual-defense obligations uniting diverse clans under communal arbitration; modern historians note the surviving document may reflect an initial 622 CE compact supplemented by closely related clauses.',
+    category: 'political',
+    sourceIds: ['sirah_maghazi_tradition', 'watt_muhammad_medina', 'cambridge_history_islam_rise']
+  },
+
+  'treaty_of_hudaybiyyah_628': {
+    id: 'treaty_of_hudaybiyyah_628',
+    name: 'Treaty of Hudaybiyyah',
+    year: 628,
+    dateString: 'March 628 CE (Dhu al-Qi\'dah 6 AH)',
+    locationName: 'Al-Hudaybiyyah, near Makkah, Hejaz',
+    coordinates: [21.441, 39.609],
+    participants: ['Prophet Muhammad ﷺ', 'Suhayl ibn Amr (Quraysh)', 'Early Muslim Community'],
+    rulerIds: ['prophet_muhammad'],
+    polityIds: ['first_islamic_state'],
+    description: 'A ten-year truce negotiated peacefully between Prophet Muhammad ﷺ and Quraysh emissaries at Hudaybiyyah when Muslims approached Makkah in pilgrim attire, deferring pilgrimage to the following year in exchange for security and freedom of tribal alignment.',
+    historicalSignificance: 'Recognized Madinah diplomatically on equal terms with Quraysh; in Qur\'anic tradition (Surah al-Fath, 48:1) and early Islamic history, the peace enabled rapid expansion of Muslim outreach across Arabia prior to 630 CE.',
+    category: 'political',
+    sourceIds: ['quran_primary_context', 'authenticated_hadith_collections', 'sirah_maghazi_tradition', 'britannica_muhammad']
+  },
+
+  'conquest_of_makkah_630': {
+    id: 'conquest_of_makkah_630',
+    name: 'Conquest of Makkah (Fath Makkah)',
+    year: 630,
+    dateString: 'January 630 CE (Ramadan 8 AH)',
+    locationName: 'Makkah (Mecca), Hejaz',
+    coordinates: [21.4225, 39.8262],
+    participants: ['Prophet Muhammad ﷺ', 'Abu Bakr (RA)', 'Early Muslim Community', 'Quraysh of Makkah'],
+    rulerIds: ['prophet_muhammad'],
+    polityIds: ['first_islamic_state'],
+    description: 'Following the breakdown of the Treaty of Hudaybiyyah, Prophet Muhammad ﷺ entered Makkah with Muslim forces with minimal bloodshed, granted general amnesty to most inhabitants, and cleared the Ka\'bah of idols, dedicating it solely to monotheistic worship.',
+    historicalSignificance: 'Reconciled the Quraysh leadership with Madinah, anchored Makkah as the spiritual focal point of Islam, and opened the way for delegations across the Arabian Peninsula; historical sources preserve reports of only brief localized skirmishing in one southern sector.',
+    category: 'religious',
+    sourceIds: ['quran_primary_context', 'authenticated_hadith_collections', 'cambridge_history_islam_rise', 'openstax_rise_of_islam']
+  },
+
+  'farewell_pilgrimage_632': {
+    id: 'farewell_pilgrimage_632',
+    name: 'Farewell Pilgrimage & Final Sermon (Hajjat al-Wada)',
+    year: 632,
+    dateString: 'March 632 CE (Dhu al-Hijjah 10 AH)',
+    locationName: 'Mount Arafat & Mina, Makkah',
+    coordinates: [21.3549, 39.9841],
+    participants: ['Prophet Muhammad ﷺ', 'Early Muslim Pilgrims'],
+    rulerIds: ['prophet_muhammad'],
+    polityIds: ['first_islamic_state'],
+    description: 'Prophet Muhammad\'s ﷺ final pilgrimage to Makkah, during which he delivered the Farewell Sermon (Khutbat al-Wada) at Arafat emphasizing the sanctity of life and property, reciprocal family obligations, abolition of blood feuds and usury, and equality of believers irrespective of lineage.',
+    historicalSignificance: 'Delivered three months before his passing in Madinah in June 632 CE; remembered in Islamic tradition alongside Surah al-Ma\'idah (5:3) as the culmination of his prophetic mission.',
+    category: 'religious',
+    sourceIds: ['quran_primary_context', 'authenticated_hadith_collections', 'pbs_muhammad_timeline', 'britannica_muhammad']
   },
 
   'deposition_romulus_476': {

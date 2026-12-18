@@ -342,7 +342,7 @@ export const POLITIES: Record<string, Polity> = {
       authenticityNote: 'Documented in Ottoman state archives and Topkapi Palace collections.'
     },
     wars: ['byzantine_ottoman_wars', 'crusade_of_varna', 'ottoman_safavid_wars', 'siege_of_vienna_wars', 'great_turkish_war', 'world_war_one'],
-    battles: ['battle_kosovo_1389', 'battle_varna', 'fall_of_constantinople_1453', 'battle_chaldiran', 'battle_mo متcs', 'battle_lepanto', 'battle_vienna_1683', 'battle_gallipoli'],
+    battles: ['battle_kosovo_1389', 'battle_varna', 'fall_of_constantinople_1453', 'battle_of_otlukbeli', 'battle_chaldiran', 'battle_mo متcs', 'battle_lepanto', 'battle_vienna_1683', 'battle_gallipoli'],
     events: ['fall_of_constantinople', 'conquest_of_egypt_1517', 'siege_of_vienna_1529', 'tanzimat_reforms'],
     culture: {
       primaryLanguages: ['Ottoman Turkish (Arabic-Persian-Turkish hybrid)', 'Arabic (religion/law)', 'Greek & Armenian in commerce'],

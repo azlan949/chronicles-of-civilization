@@ -1,0 +1,318 @@
+{
+  "generatedAt": "2026-12-11T23:17:15.393132+00:00",
+  "pipelineScript": "scripts/build_historical_datasets.py",
+  "sources": [
+    {
+      "id": "cliopatria",
+      "name": "Cliopatria \u2014 Aligned Historical Polity Boundaries",
+      "repositoryUrl": "https://github.com/ucmerced-giscenter/cliopatria",
+      "upstreamUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "license": "CC BY 4.0",
+      "attribution": "Bennett, J. S., Mutch, E., Tollefson, A., et al. (2025). Cliopatria, Scientific Data 12, 247; UC Merced Library GIS Center Aligned Release.",
+      "temporalCoverage": "3400 BCE \u2013 2024 CE",
+      "geographicCoverage": "Global (all inhabited continents; pre-modern frontier/stateless zones reflect historical source sparsity)",
+      "limitations": "Snapshot/interval polygons; external Wikidata and SeshatID metadata preserved from upstream without live API queries.",
+      "stats": {
+        "validShapes": 12043,
+        "skippedInvalid": 0,
+        "politiesCount": 1540,
+        "eraBundles": 15,
+        "snapshotYearsCount": 937
+      }
+    },
+    {
+      "id": "pleiades",
+      "name": "Pleiades: A Gazetteer of Past Places (v4.1)",
+      "repositoryUrl": "https://github.com/isawnyu/pleiades.datasets",
+      "license": "CC BY 3.0",
+      "attribution": "Pleiades Gazetteer, Institute for the Study of the Ancient World (NYU) & Ancient World Mapping Center.",
+      "temporalCoverage": "Predominantly Bronze Age \u2013 Late Antiquity / Early Medieval",
+      "geographicCoverage": "Primarily Mediterranean, Near East, Europe, North Africa, and parts of Asia (not a complete global ancient cities gazetteer).",
+      "limitations": "Includes both precise and rough representative coordinates; unlocated places excluded; places are not automatically classified as capitals.",
+      "stats": {
+        "placesCount": 20151,
+        "skippedUnlocated": 6506,
+        "skippedInvalidCoords": 630,
+        "skippedNonSelectedTypes": 15154
+      }
+    },
+    {
+      "id": "every-battle",
+      "name": "Every Battle in History (Wikidata Extract)",
+      "repositoryUrl": "https://doi.org/10.5281/zenodo.23857870",
+      "license": "CC BY 4.0 (Wikidata source CC0)",
+      "attribution": "Hotham, T. (2026) Every battle in history: five thousand years of battles in Wikidata. Zenodo.",
+      "temporalCoverage": "3001 BCE \u2013 2026 CE",
+      "geographicCoverage": "Global, with documented modern & European weighting bias in Wikidata.",
+      "limitations": "Undated or unlocated Wikidata items excluded; legendary early dates reflect Wikidata entries.",
+      "stats": {
+        "battlesCount": 13593,
+        "skipped": 6609
+      }
+    },
+    {
+      "id": "whoruled",
+      "name": "WhoRuled Historical Rulers & Events",
+      "repositoryUrl": "https://github.com/nsijwali/WhoRuled",
+      "license": "MIT (code), CC0 1.0 / CC BY-SA 4.0 (facts)",
+      "attribution": "WhoRuled contributors & cited Wikipedia/Wikidata sources.",
+      "temporalCoverage": "1000 BCE \u2013 2026 CE",
+      "geographicCoverage": "Global sovereign states keyed by Wikidata QID.",
+      "limitations": "Covers major states with QID fact sheets; linked only when Wikidata QID matches.",
+      "stats": {
+        "politiesCount": 543
+      }
+    },
+    {
+      "id": "natural-earth",
+      "name": "Natural Earth 1:50m Physical & Cultural Vectors",
+      "repositoryUrl": "https://www.naturalearthdata.com/",
+      "license": "Public Domain",
+      "attribution": "Made with Natural Earth.",
+      "temporalCoverage": "Modern baseline physical geography & country reference borders",
+      "geographicCoverage": "Global",
+      "limitations": "Modern shorelines differ slightly from ancient coastlines (e.g. Aral Sea, river deltas).",
+      "stats": {
+        "files": {
+          "ne_50m_land.geojson": 1259384,
+          "ne_50m_lakes.geojson": 406876,
+          "ne_50m_rivers.geojson": 524364,
+          "modern_countries.geojson": 1682431
+        },
+        "modernCountriesCount": 242
+      }
+    },
+    {
+      "id": "awmc-geodata",
+      "name": "AWMC Historical Geography (Roads, Aqueducts, Canals, Inland Water)",
+      "repositoryUrl": "https://github.com/AWMC/geodata",
+      "license": "ODbL 1.0",
+      "attribution": "Ancient World Mapping Center (AWMC), University of North Carolina at Chapel Hill (ODbL v1.0).",
+      "temporalCoverage": "Archaic \u2013 Late Antiquity / Roman Empire",
+      "geographicCoverage": "Mediterranean, Near East & Ancient World",
+      "limitations": "Focused on Classical & Roman Mediterranean world; roads are classified as historical roads rather than automatically assumed trade routes.",
+      "stats": {
+        "roads": 3165,
+        "aqueducts": 323,
+        "canals": 62,
+        "inlandWater": 268
+      }
+    },
+    {
+      "id": "itiner-e",
+      "name": "Itiner-e: Digital Atlas of Roman Empire Roads",
+      "repositoryUrl": "https://itiner-e.org/ (Zenodo DOI: 10.5281/zenodo.17122148)",
+      "license": "CC BY 4.0",
+      "attribution": "de Soto, P., Pazout, A., Brughmans, T., et al. (2025). Itiner-e: Digital Atlas of Roman Roads (Zenodo 17122148).",
+      "temporalCoverage": "Roman Republic & Empire",
+      "geographicCoverage": "Roman Empire (Europe, North Africa, Near East)",
+      "limitations": "Not bundled at runtime: Zenodo CDN throttled/stalled the 78 MB GeoJSON export; AWMC Ancient Roads (3,165 segments, ODbL 1.0) supplies active Mediterranean road coverage.",
+      "stats": {
+        "segments": 0
+      }
+    },
+    {
+      "id": "cshapes-2.0",
+      "name": "CShapes 2.0 Historical State Borders Dataset",
+      "repositoryUrl": "https://icr.ethz.ch/data/cshapes/",
+      "license": "CC BY-NC-SA 4.0",
+      "attribution": "Schvitz, G., Girardin, L., R\u00fcegger, S., Weidmann, N. B., Cederman, L.-E., & Gleditsch, K. S. (2022). Mapping the International System, 1886\u20132019: The CShapes 2.0 Dataset. ETH Zurich ICR.",
+      "temporalCoverage": "1886 CE \u2013 2019 CE",
+      "geographicCoverage": "Global Modern State System",
+      "limitations": "Kept logically separate from Cliopatria; non-commercial ShareAlike (CC BY-NC-SA 4.0); COW/GW system codes stripped during normalization.",
+      "stats": {
+        "polygons": 710
+      }
+    },
+    {
+      "id": "waratlas-mit",
+      "name": "Historical War Atlas Metadata (Empire Biographies & Global Conflict Index)",
+      "repositoryUrl": "https://github.com/jtroll/waratlas",
+      "license": "MIT",
+      "attribution": "jtroll/waratlas contributors (MIT License) & referenced Wikipedia empire summaries.",
+      "temporalCoverage": "3100 BCE \u2013 Present",
+      "geographicCoverage": "Global",
+      "limitations": "Used only for supplemental empire Wikipedia biographies and conflict index alignment; Cliopatria remains primary boundary dataset.",
+      "stats": {
+        "empireProfiles": 419
+      }
+    },
+    {
+      "id": "chronology-of-civilizations",
+      "name": "Chronology of Civilizations (Polity & Entry Index)",
+      "repositoryUrl": "https://chronology-of-civilizations.org/data/",
+      "license": "CC BY 4.0",
+      "attribution": "Chronology of Civilizations (CC BY 4.0) \u2014 index metadata & external reference links only.",
+      "temporalCoverage": "3500 BCE \u2013 Present",
+      "geographicCoverage": "Global regional balance (Middle East, East Asia, Africa, Americas, South Asia, Europe)",
+      "limitations": "Index metadata & concise notes only; full external article bodies are not redistributed.",
+      "stats": {
+        "politiesIndexed": 211
+      }
+    },
+    {
+      "id": "historymap-data",
+      "name": "HistoryMap Data Curated Global Events",
+      "repositoryUrl": "https://github.com/AdamKmet1997/HistoryMap-Data",
+      "license": "CC BY-SA 4.0",
+      "attribution": "HistoryMap-Data contributors (CC BY-SA 4.0).",
+      "temporalCoverage": "Ancient \u2013 Contemporary",
+      "geographicCoverage": "Global (Americas, Africa, Asia, Europe, Oceania)",
+      "limitations": "Event summaries retain original reference URLs and date granularity.",
+      "stats": {
+        "eventsCount": 192
+      }
+    },
+    {
+      "id": "openhistory",
+      "name": "OpenHistory Polity Metadata (Wikidata QIDs, Capitals & Succession)",
+      "repositoryUrl": "https://github.com/kdhillon/openhistory",
+      "license": "CC BY-SA 4.0 / CC0 1.0",
+      "attribution": "OpenHistory Contributors / Wikidata & Wikipedia.",
+      "temporalCoverage": "9600 BCE \u2013 Present",
+      "geographicCoverage": "Global",
+      "limitations": "Used for metadata linking (polityType, capitals, succession QIDs, summaries); Cliopatria remains geometry source.",
+      "stats": {
+        "polityMatches": 1169
+      }
+    },
+    {
+      "id": "padisahlar-atlasi",
+      "name": "Padi\u015fahlar Atlas\u0131 / Atlas of the Ottoman Sultans (1299\u20131939)",
+      "repositoryUrl": "https://github.com/padisahlaratlasi/padisahlar-atlasi-data",
+      "license": "CC BY 4.0",
+      "attribution": "\u00d6ngel, O\u011fuz Emre (2026). Padi\u015fahlar Atlas\u0131 / Atlas of the Ottoman Sultans (Zenodo 24258905; TDV \u0130sl\u00e2m Ansiklopedisi).",
+      "temporalCoverage": "1299 CE \u2013 1939 CE",
+      "geographicCoverage": "Ottoman Empire & Republic of Turkey",
+      "limitations": "Scoped strictly to Ottoman Empire & Turkish Republic succession; 282 dated territorial changes, 40 sultan reigns.",
+      "stats": {
+        "sultanReigns": 40,
+        "events": 120
+      }
+    },
+    {
+      "id": "ancient_civilizations_encyclopedia",
+      "name": "Global Ancient Civilizations Encyclopedia",
+      "provider": "UNESCO WHC, Cliopatria, Pleiades, The Met Open Access (CC0), Chinese-History Artifacts",
+      "license": "CC0 / CC BY 4.0 / CC BY-SA 4.0",
+      "recordCount": 77,
+      "description": "77 globally balanced civilizations across 9 world regions."
+    }
+  ],
+  "battleEnrichment": {
+    "generatedAt": "2026-12-16T22:22:28.053536+00:00",
+    "script": "scripts/build_battle_enrichment.py",
+    "totalBattles": 13854,
+    "enrichedDossiers": 13654,
+    "withOpposingSides": 12025,
+    "withCommanders": 10057,
+    "withNarratives": 13180,
+    "withStrength": 8516,
+    "withCasualties": 8482,
+    "shards": 16,
+    "attribution": "Wikidata (CC0 1.0), English Wikipedia military conflict articles & cited references (CC BY-SA 4.0), Every Battle in History (Hotham 2026, CC BY 4.0), The War Atlas Open Dataset (Purcell-Analytics, CC BY 4.0), and CDB90 U.S. Army CAA Database of Battles (jrnold/CDB90, CC0 1.0)."
+  },
+  "warEnrichment": {
+    "generatedAt": "2026-12-16T22:22:34.900989+00:00",
+    "script": "scripts/build_war_enrichment.py",
+    "enrichedWarsCount": 1486,
+    "withHistWarDBParticipants": 1455,
+    "sources": [
+      "VincenzoManto/HistWarDB (MIT License, COW/GW codes stripped)",
+      "Purcell-Analytics/war_atlas_data (CC BY 4.0)",
+      "Every Battle in History (CC BY 4.0 / Wikidata CC0)"
+    ]
+  },
+  "geographyUpdatedAt": "2026-12-12T14:18:32.427522+00:00",
+  "polityEnrichment": {
+    "generatedAt": "2026-12-17T21:26:58.032954+00:00",
+    "script": "scripts/enrich_complete_polities.py",
+    "totalPolities": 1540,
+    "withExtract": 1539,
+    "withWars": 673,
+    "withBattles": 730,
+    "withTerritoryHistory": 1540,
+    "wellDocumented": 1099,
+    "partiallyDocumented": 440,
+    "limitedRecords": 1
+  },
+  "rulerEnrichment": {
+    "generatedAt": "2026-12-17T14:51:51.133342+00:00",
+    "script": "scripts/build_ruler_dataset.py",
+    "uniqueRulers": 12329,
+    "withPortraits": 6470,
+    "withVerifiedCommonsPortraits": 6331,
+    "withDocumentedReignDates": 10980,
+    "withBattleRelationships": 969,
+    "femaleSovereignsCount": 282,
+    "dynastiesIndexed": 470,
+    "shards": 64,
+    "byCategory": {
+      "political_leader": 4959,
+      "monarch": 5111,
+      "sovereign_ruler": 2230,
+      "regent": 29
+    },
+    "byRegion": {
+      "europe": 2283,
+      "central_asia": 41,
+      "middle_east": 1436,
+      "east_asia": 1788,
+      "south_asia": 753,
+      "americas": 1458,
+      "global": 3372,
+      "africa": 1013,
+      "southeast_asia": 114,
+      "oceania": 71
+    }
+  },
+  "polityExpansion": {
+    "generatedAt": "2026-12-18T08:03:12.666498+00:00",
+    "script": "scripts/expand_polities_comprehensive.py",
+    "totalPolities": 1741,
+    "newlyAddedVerifiedPolities": 201,
+    "addedByRegion": {
+      "africa": 38,
+      "middle_east": 5,
+      "south_asia": 5,
+      "east_asia": 2,
+      "southeast_asia": 4,
+      "europe": 17,
+      "central_asia": 3,
+      "americas": 36,
+      "oceania": 91
+    },
+    "totalDossiers": 1741
+  },
+  "masterDataUpgrade": {
+    "generatedAt": "2026-12-18T11:55:00+00:00",
+    "scripts": [
+      "scripts/enrich_polities_dynasties_wars.py",
+      "scripts/enrich_rulers_and_battles.py",
+      "scripts/enrich_reigns_portraits_wars_final.py",
+      "scripts/add_imran_khan.py"
+    ],
+    "politiesTotal": 1741,
+    "politiesWithSummary": 1741,
+    "politiesWithExtract": 1741,
+    "politiesWellDocumented": 1331,
+    "canonicalFlagRegistryEntries": 555,
+    "dynastiesTotal": 415,
+    "dynastiesWithInfo": 394,
+    "enrichedWarsTotal": 1486,
+    "enrichedWarsWithDescription": 1486,
+    "rulersTotal": 12239,
+    "rulersWithFullBiographyFlag": 12053,
+    "rulersWithVerifiedPortraitUrl": 7927,
+    "imranKhanRecordId": "ruler_Q155164",
+    "battlesTotal": 13854,
+    "externalAttributions": [
+      "Wikidata SPARQL Service (CC0 1.0)",
+      "English Wikipedia Action API (CC BY-SA 4.0)",
+      "Wikimedia Commons ImageInfo API (Per-file CC / Public Domain licenses)",
+      "National Assembly of Pakistan (https://na.gov.pk/)",
+      "Prime Minister's Office of Pakistan (https://pmo.gov.pk/)",
+      "National Portrait Gallery, London (https://www.npg.org.uk/)"
+    ]
+  }
+}

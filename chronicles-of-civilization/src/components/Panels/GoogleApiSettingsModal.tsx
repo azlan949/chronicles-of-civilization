@@ -5,8 +5,8 @@ interface GoogleApiSettingsModalProps {
   currentKey: string;
   onSaveKey: (key: string) => void;
   onClose: () => void;
-  mapEngine: 'leaflet' | 'google';
-  onSelectMapEngine: (engine: 'leaflet' | 'google') => void;
+  mapEngine: 'globe3d' | 'atlas' | 'google';
+  onSelectMapEngine: (engine: 'globe3d' | 'atlas' | 'google') => void;
   googleMapType: 'satellite' | 'terrain' | 'dark_roadmap' | 'hybrid';
   onSelectGoogleMapType: (type: 'satellite' | 'terrain' | 'dark_roadmap' | 'hybrid') => void;
 }
@@ -32,7 +32,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md animate-fadeIn select-none">
+    <div className="fixed inset-0 z-[300] flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md animate-fadeIn select-none">
       <div className="w-full max-w-2xl bg-charcoal-900 border border-gold/50 rounded-2xl shadow-2xl flex flex-col overflow-hidden">
         {/* Header */}
         <div className="p-4 sm:p-5 border-b border-charcoal-700 bg-charcoal-950 flex items-center justify-between">
@@ -41,7 +41,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
               <Key className="w-5 h-5 text-gold" />
             </div>
             <div>
-              <h3 className="font-serif font-bold text-lg text-parchment-50">
+              <h3 className="font-serif font-bold text-lg text-white">
                 Google Maps Platform Integration
               </h3>
               <p className="text-xs text-parchment-400">
@@ -62,22 +62,37 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
         <div className="p-4 sm:p-6 space-y-5 text-xs sm:text-sm text-parchment-200 overflow-y-auto max-h-[75vh]">
           {/* Engine Selector */}
           <div>
-            <label className="block text-xs uppercase font-serif font-bold text-gold tracking-wider mb-2">
+            <label className="block text-xs uppercase font-serif font-bold text-[#E6EAF0] tracking-wider mb-2">
               Select Active Cartographic Engine
             </label>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
               <button
                 type="button"
-                onClick={() => onSelectMapEngine('leaflet')}
+                onClick={() => onSelectMapEngine('globe3d')}
                 className={`p-3 rounded-xl border text-left transition-all ${
-                  mapEngine === 'leaflet'
-                    ? 'bg-gold/20 border-gold text-gold font-bold shadow-glow-gold'
+                  mapEngine === 'globe3d'
+                    ? 'bg-gold/20 border-gold text-white font-bold shadow-glow-gold'
                     : 'bg-charcoal-950 border-charcoal-700 text-parchment-300 hover:border-gold/30'
                 }`}
               >
-                <div className="font-serif text-sm">🏛 Museum Antique Atlas</div>
+                <div className="font-serif text-sm">🌐 3D Earth (Three.js)</div>
                 <div className="text-[11px] text-parchment-400 mt-1 font-normal">
-                  Vector dark cartography with vintage parchment styling. Zero API key required.
+                  Curved 3D territories, atmospheric glow, terrain relief &amp; cultural monuments.
+                </div>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => onSelectMapEngine('atlas')}
+                className={`p-3 rounded-xl border text-left transition-all ${
+                  mapEngine === 'atlas'
+                    ? 'bg-gold/20 border-gold text-white font-bold shadow-glow-gold'
+                    : 'bg-charcoal-950 border-charcoal-700 text-parchment-300 hover:border-gold/30'
+                }`}
+              >
+                <div className="font-serif text-sm">🏛 ChronoAtlas (2D)</div>
+                <div className="text-[11px] text-parchment-400 mt-1 font-normal">
+                  Flat MapLibre vector cartography with Cliopatria &amp; Pleiades.
                 </div>
               </button>
 
@@ -92,7 +107,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
                 }}
                 className={`p-3 rounded-xl border text-left transition-all ${
                   mapEngine === 'google'
-                    ? 'bg-gold/20 border-gold text-gold font-bold shadow-glow-gold'
+                    ? 'bg-gold/20 border-gold text-white font-bold shadow-glow-gold'
                     : 'bg-charcoal-950 border-charcoal-700 text-parchment-300 hover:border-gold/30'
                 } ${(!currentKey || currentKey.trim() === '') ? 'opacity-70 cursor-not-allowed' : ''}`}
               >
@@ -109,7 +124,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
           {/* Google Maps Layer Type Selector */}
           {mapEngine === 'google' && (
             <div>
-              <label className="block text-xs uppercase font-serif font-bold text-gold tracking-wider mb-2">
+              <label className="block text-xs uppercase font-serif font-bold text-[#E6EAF0] tracking-wider mb-2">
                 Google Maps Layer Type
               </label>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
@@ -140,7 +155,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
           {/* API Key Form */}
           <form onSubmit={handleSave} className="space-y-3">
             <div>
-              <label className="block text-xs uppercase font-serif font-bold text-gold tracking-wider mb-1.5">
+              <label className="block text-xs uppercase font-serif font-bold text-[#E6EAF0] tracking-wider mb-1.5">
                 Google Maps JavaScript API Key
               </label>
               <div className="relative flex items-center">
@@ -197,7 +212,7 @@ export const GoogleApiSettingsModal: React.FC<GoogleApiSettingsModalProps> = ({
 
           {/* Quick Guide to getting a free Google Maps API Key */}
           <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-800 text-xs space-y-1.5">
-            <div className="font-serif font-bold text-gold text-xs flex items-center justify-between">
+            <div className="font-serif font-bold text-[#E6EAF0] text-xs flex items-center justify-between">
               <span>Need a Google Maps API Key?</span>
               <a
                 href="https://console.cloud.google.com/google/maps-apis/overview"

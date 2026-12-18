@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-17T21:41:52.471841+00:00",
+  "totalRepositoriesInvestigated": 15,
+  "repositoriesSuccessfullyFetched": 14,
+  "datasetsInspected": 14,
+  "rawRecordsDiscovered": 16345,
+  "uniqueRulerRecordsImported": 12238,
+  "duplicateRecordsDetected": 3883,
+  "duplicateRecordsResolved": 3978,
+  "rejectedNonSovereignOrInvalid": 169,
+  "withPortraits": 6404,
+  "withVerifiedCommonsPortraits": 6331,
+  "withBiographies": 10880,
+  "withDocumentedReignDates": 10891,
+  "withDynastyLinks": 3767,
+  "withBattleRelationships": 969,
+  "withVerifiedVictories": 663,
+  "withVerifiedDefeats": 457,
+  "withIncompleteInformation": 6852,
+  "withDisputedInformation": 9,
+  "femaleSovereignsCount": 282,
+  "byCategory": {
+    "political_leader": 4890,
+    "monarch": 5089,
+    "sovereign_ruler": 2227,
+    "prophet_community_leader": 3,
+    "regent": 29
+  },
+  "byRegion": {
+    "europe": 2283,
+    "central_asia": 41,
+    "middle_east": 1436,
+    "east_asia": 1788,
+    "south_asia": 753,
+    "americas": 1458,
+    "global": 3372,
+    "africa": 1013,
+    "southeast_asia": 114,
+    "oceania": 71
+  },
+  "byEra": {
+    "modern": 6439,
+    "classical": 568,
+    "medieval": 2277,
+    "ancient": 1165,
+    "late_antiquity": 552,
+    "early_modern": 1328
+  },
+  "byVerificationStatus": {
+    "Verified": 3415,
+    "Disputed": 9,
+    "Supported": 8693,
+    "Unverified": 212
+  },
+  "bySource": {
+    "britannica_academic": 4,
+    "seshat_cliopatria": 6,
+    "european_monarchies_timeline": 219,
+    "rulers_ofthepast": 5133,
+    "whoruled": 2295,
+    "monarchs_mit": 276,
+    "wikidata_sparql": 3856,
+    "arrian_anabasis": 1,
+    "cambridge_ancient_hist": 4,
+    "rulers_ofancientegypt": 389,
+    "secret_history_mongols": 1,
+    "chinese_history": 274,
+    "rulers_ofancientrome": 111,
+    "roman_emperors_linked": 232,
+    "oxford_byzantine_dict": 1,
+    "cambridge_medieval_hist": 2,
+    "chalcraft_middle_east": 1,
+    "archigos": 2791,
+    "padisahlar_atlasi": 37,
+    "crusaderatlas": 24,
+    "vega_monarchs": 12,
+    "aok_chinese": 345
+  },
+  "licenceNotes": [
+    {
+      "source": "Wikidata & CC0 Entities",
+      "license": "CC0 1.0",
+      "restriction": "No restriction"
+    },
+    {
+      "source": "Wikipedia & Rulers of the Past / WhoRuled",
+      "license": "CC BY-SA 4.0",
+      "restriction": "Attribution and ShareAlike notice preserved"
+    },
+    {
+      "source": "European Monarchies Timeline / Monarchs / Humanity",
+      "license": "MIT",
+      "restriction": "Preserve copyright notice"
+    },
+    {
+      "source": "Crusader Atlas / Padi\u015fahlar Atlas\u0131",
+      "license": "CC BY 4.0",
+      "restriction": "Attribution required"
+    },
+    {
+      "source": "Archigos 4.1",
+      "license": "Academic Research Dataset",
+      "restriction": "Cite Goemans, Gleditsch, and Chiozza (2009); COW numeric state codes stripped"
+    },
+    {
+      "source": "Hieroglyphics (EXCLUDED)",
+      "license": "MIT",
+      "restriction": "Excluded after inspection: Unikemet contains hieroglyphic Unicode sign tables rather than historical pharaohs"
+    },
+    {
+      "source": "bertob/dynasty (EXCLUDED)",
+      "license": "AGPL-3.0",
+      "restriction": "Excluded after license audit to avoid AGPL contamination in frontend bundle"
+    }
+  ],
+  "remainingDataGaps": [
+    "Pre-classical Sumerian, Akkadian, Elamite, and early bronze city-state rulers frequently lack unambiguous calendar years and portraits.",
+    "Oral-tradition African, Polynesian, and Pre-Columbian regional chieftaincies before European or Arabic chronicles have sparser reign intervals on Wikidata.",
+    "Wikidata commanders on many regional battles record plain names without QIDs, limiting personal military record matching unless full name and chronological overlap align safely."
+  ],
+  "withFullBiography": 12048,
+  "remainingWithoutBiography": 190
+}

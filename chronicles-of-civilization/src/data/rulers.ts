@@ -91,23 +91,30 @@ export const RULERS: Record<string, Ruler> = {
 
   'mehmed_ii': {
     id: 'mehmed_ii',
-    name: 'Mehmed II (The Conqueror)',
-    alternativeNames: ['Fatih Sultan Mehmed', 'Mehmed the Conqueror', 'Muhammed II'],
+    wikidataId: 'Q34503',
+    name: 'Mehmed II (Mehmed the Conqueror)',
+    alternativeNames: ['Fatih Sultan Mehmed', 'Mehmed the Conqueror', 'Mehmed II', 'Mehemmed-i sānī', 'el-Fâtih'],
     reignStart: 1451,
     reignEnd: 1481,
-    birthYear: 1432,
-    deathYear: 1481,
+    reignDisplay: '1444–1446 CE; 1451–1481 CE',
+    reignSpans: [[1444, 1446], [1451, 1481]],
+    birthYear: 1432, // 30 March 1432
+    deathYear: 1481, // 3 May 1481
     dynasty: 'House of Osman',
     polityId: 'ottoman_empire',
     predecessor: 'Murad II',
     successor: 'Bayezid II',
-    capital: 'Kostantiniyye (Istanbul)',
-    majorWars: ['conquest_of_constantinople', 'ottoman_venetian_war', 'conquest_of_trebizond', 'conquest_of_albania'],
+    capital: 'Edirne / Constantinople (Kostantiniyye)',
+    majorWars: ['byzantine_ottoman_wars'],
     majorBattles: ['fall_of_constantinople_1453', 'battle_of_otlukbeli'],
-    majorReforms: ['Codified imperial laws into the Kanunname', 'Adopted the Byzantine imperial title Kayser-i Rûm (Caesar of Rome)', 'Constructed the Grand Bazaar and Topkapi Palace complexes'],
-    majorEvents: ['fall_of_constantinople_1453', 'conversion_of_hagia_sophia'],
-    historicalLegacy: 'Extinguished the final remnant of the ancient Roman Empire in 1453, transforming the Ottoman state into an undisputed world empire and establishing Istanbul as the political and architectural heart of the Islamic world.',
-    sources: ['chalcraft_middle_east', 'cambridge_medieval_hist'],
+    majorReforms: [
+      'Codified Ottoman dynastic and secular imperial statutes into the Kanunname',
+      'Repopulated and rebuilt Constantinople as the imperial seat (Kostantiniyye) and patronized Topkapı Palace and the Grand Bazaar',
+      'Expanded centralized Janissary infantry and Timariot military institutions while patronizing Islamic, Greek, and Italian Renaissance arts and sciences'
+    ],
+    majorEvents: ['fall_of_constantinople'],
+    historicalLegacy: 'Seventh Sultan of the Ottoman Empire (born 30 March 1432 – died 3 May 1481), son of Murad II. Reigned twice — first as a youth from August 1444 to September 1446 before Murad II returned to face Christian crusaders, and second from February 1451 to May 1481. Conquered Constantinople on 29 May 1453 at age 21, conquered Serbia, the Morea, Trebizond, Bosnia, and Crimea, defeated Uzun Hasan at Otlukbeli (1473), and established the classical Ottoman imperial order succeeded by his son Bayezid II.',
+    sources: ['babinger_mehmed_1992', 'tdv_islam_ansiklopedisi_otlukbeli', 'cambridge_medieval_hist', 'seshat_cliopatria'],
     certainty: 'well_established'
   },
 
@@ -135,6 +142,7 @@ export const RULERS: Record<string, Ruler> = {
 
   'emperor_taizong_tang': {
     id: 'emperor_taizong_tang',
+    wikidataId: 'Q9701',
     name: 'Emperor Taizong of Tang (Li Shimin)',
     alternativeNames: ['Li Shimin', 'Tian Kehan (Heavenly Khagan)'],
     reignStart: 626,
@@ -219,5 +227,62 @@ export const RULERS: Record<string, Ruler> = {
     historicalLegacy: 'The last native Latin-speaking Roman Emperor, whose legal code preserved Roman jurisprudence for modern civilization and whose generals briefly reconquered Italy and North Africa, though his reign was battered by the catastrophic 541 Plague.',
     sources: ['oxford_byzantine_dict', 'cambridge_medieval_hist'],
     certainty: 'well_established'
+  },
+
+  'prophet_muhammad': {
+    id: 'prophet_muhammad',
+    wikidataId: 'Q9458',
+    name: 'Prophet Muhammad ﷺ',
+    alternativeNames: [
+      'مُحَمَّدٌ ﷺ',
+      'محمد',
+      'Muhammad ibn Abdullah ibn Abd al-Muttalib',
+      'Muhammad ibn Abdullah',
+      'Abu al-Qasim',
+      'Al-Amin (The Trustworthy)',
+      'As-Sadiq (The Truthful)'
+    ],
+    reignStart: 622,
+    reignEnd: 632,
+    reignDisplay: '622–632 CE (Medinan Leadership; c. 610–632 CE Prophetic Mission)',
+    reignSpans: [[622, 632]],
+    birthYear: 570, // Approximate; traditionally linked to the Year of the Elephant
+    deathYear: 632, // June 632 CE in Madinah
+    dynasty: 'Banu Hashim · Quraysh',
+    polityId: 'first_islamic_state',
+    predecessor: 'None (Foundational Leader of the Early Muslim Community in Madinah, 622 CE)',
+    successor: 'Abu Bakr (RA) (1st Caliph of the Rashidun Caliphate, 632–634 CE)',
+    capital: 'Madinah (Yathrib)',
+    majorWars: [],
+    majorBattles: ['battle_badr'],
+    majorReforms: [
+      'Proclamation of ethical monotheism (Tawhid), charity (Zakat), and moral accountability in Qur\'anic teaching',
+      'Covenant (Constitution) of Madinah establishing mutual defense and communal arbitration among Muslim, Jewish, and allied tribes',
+      'Treaty of Hudaybiyyah (628 CE) establishing diplomatic truce with Makkah and expanding peaceful regional outreach',
+      'General amnesty upon the peaceful entry into Makkah (630 CE) and the Farewell Sermon (632 CE) affirming human moral equality and the sanctity of life and property'
+    ],
+    majorEvents: [
+      'the_hijra_622',
+      'constitution_of_madinah_622',
+      'treaty_of_hudaybiyyah_628',
+      'conquest_of_makkah_630',
+      'farewell_pilgrimage_632'
+    ],
+    historicalLegacy:
+      'Born approximately 570 CE in Makkah (traditionally the Year of the Elephant) into the Banu Hashim clan of Quraysh; in Islamic belief, the final Prophet and Messenger of Allah following first revelations around c. 610 CE. After the 622 CE Hijrah to Madinah, he served as religious guide and community and political leader until his passing in June 632 CE, uniting much of the Arabian Peninsula and establishing enduring religious, legal, ethical, and civic foundations; succeeded in temporal leadership by Abu Bakr (RA) as the first Caliph.',
+    sources: [
+      'quran_primary_context',
+      'authenticated_hadith_collections',
+      'sirah_maghazi_tradition',
+      'britannica_muhammad',
+      'cambridge_history_islam_rise',
+      'openstax_rise_of_islam',
+      'pbs_muhammad_timeline',
+      'watt_muhammad_medina'
+    ],
+    certainty: 'generally_accepted',
+    rulerCategory: 'prophet_community_leader',
+    portraitType: 'sacred_calligraphy',
+    arabicCalligraphy: 'مُحَمَّدٌ'
   }
 };

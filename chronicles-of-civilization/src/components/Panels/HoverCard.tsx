@@ -78,7 +78,7 @@ export const HoverCard: React.FC<HoverCardProps> = ({
           </div>
 
           <div>
-            <h3 className="font-serif font-black text-sm text-parchment-50 leading-tight">
+            <h3 className="font-serif font-black text-sm text-white leading-tight">
               {polity.name}
             </h3>
             <span className="text-[10px] uppercase tracking-wider text-gold/80 font-serif">
@@ -161,8 +161,8 @@ export const HoverCard: React.FC<HoverCardProps> = ({
       {/* Major Event */}
       {relevantEvent && (
         <div className="mb-2 text-xs">
-          <div className="text-[10px] text-gold uppercase font-serif font-bold flex items-center gap-1 mb-0.5">
-            <Star className="w-3 h-3" />
+          <div className="text-[10px] text-[#E6EAF0] uppercase font-serif font-bold flex items-center gap-1 mb-0.5">
+            <Star className="w-3 h-3 text-gold" />
             <span>Key Event</span>
           </div>
           <div className="text-[11px] text-parchment-200 truncate">

@@ -1,0 +1,17 @@
+external-repos/
+*.zip
+**/node_modules/
+chronicles-of-civilization/dist/
+warzone-server/dist/
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+__pycache__/
+*.py[cod]
+**/.cache_*
+*.swp
+.DS_Store
+Thumbs.db

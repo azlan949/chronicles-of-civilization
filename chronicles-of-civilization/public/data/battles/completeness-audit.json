@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-17T21:31:23.574940+00:00",
+  "totalBattles": 13854,
+  "withDossiers": 13854,
+  "wellDocumented": 9125,
+  "partiallyDocumented": 2777,
+  "limitedHistoricalRecords": 1952,
+  "byOutcomeValue": {
+    "Victory": 9581,
+    "Inconclusive": 444,
+    "Undetermined": 3759,
+    "Draw": 34,
+    "Disputed": 36
+  }
+}

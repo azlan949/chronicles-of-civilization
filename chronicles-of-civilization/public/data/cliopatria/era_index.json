@@ -1,0 +1,107 @@
+[
+  {
+    "id": "era_01",
+    "minYear": -3400,
+    "maxYear": -1500,
+    "file": "/data/cliopatria/bundles/era_01.json",
+    "featureCount": 68
+  },
+  {
+    "id": "era_02",
+    "minYear": -1499,
+    "maxYear": -800,
+    "file": "/data/cliopatria/bundles/era_02.json",
+    "featureCount": 85
+  },
+  {
+    "id": "era_03",
+    "minYear": -799,
+    "maxYear": -400,
+    "file": "/data/cliopatria/bundles/era_03.json",
+    "featureCount": 224
+  },
+  {
+    "id": "era_04",
+    "minYear": -399,
+    "maxYear": -100,
+    "file": "/data/cliopatria/bundles/era_04.json",
+    "featureCount": 567
+  },
+  {
+    "id": "era_05",
+    "minYear": -99,
+    "maxYear": 200,
+    "file": "/data/cliopatria/bundles/era_05.json",
+    "featureCount": 379
+  },
+  {
+    "id": "era_06",
+    "minYear": 201,
+    "maxYear": 500,
+    "file": "/data/cliopatria/bundles/era_06.json",
+    "featureCount": 605
+  },
+  {
+    "id": "era_07",
+    "minYear": 501,
+    "maxYear": 750,
+    "file": "/data/cliopatria/bundles/era_07.json",
+    "featureCount": 751
+  },
+  {
+    "id": "era_08",
+    "minYear": 751,
+    "maxYear": 1000,
+    "file": "/data/cliopatria/bundles/era_08.json",
+    "featureCount": 1162
+  },
+  {
+    "id": "era_09",
+    "minYear": 1001,
+    "maxYear": 1200,
+    "file": "/data/cliopatria/bundles/era_09.json",
+    "featureCount": 1122
+  },
+  {
+    "id": "era_10",
+    "minYear": 1201,
+    "maxYear": 1400,
+    "file": "/data/cliopatria/bundles/era_10.json",
+    "featureCount": 1489
+  },
+  {
+    "id": "era_11",
+    "minYear": 1401,
+    "maxYear": 1600,
+    "file": "/data/cliopatria/bundles/era_11.json",
+    "featureCount": 1610
+  },
+  {
+    "id": "era_12",
+    "minYear": 1601,
+    "maxYear": 1750,
+    "file": "/data/cliopatria/bundles/era_12.json",
+    "featureCount": 1193
+  },
+  {
+    "id": "era_13",
+    "minYear": 1751,
+    "maxYear": 1870,
+    "file": "/data/cliopatria/bundles/era_13.json",
+    "featureCount": 1921
+  },
+  {
+    "id": "era_14",
+    "minYear": 1871,
+    "maxYear": 1945,
+    "file": "/data/cliopatria/bundles/era_14.json",
+    "featureCount": 1061
+  },
+  {
+    "id": "era_15",
+    "minYear": 1946,
+    "maxYear": 2024,
+    "file": "/data/cliopatria/bundles/era_15.json",
+    "featureCount": 830
+  }
+]

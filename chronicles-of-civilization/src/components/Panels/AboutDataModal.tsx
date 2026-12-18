@@ -1,14 +1,25 @@
-import React from 'react';
-import { X, Info, ShieldCheck, Database, Scale, Globe, BookOpen, AlertCircle } from 'lucide-react';
-import { HISTORICAL_SOURCES } from '../../data/sources';
+import React, { useEffect, useState } from 'react';
+import { X, Info, Database, Scale } from 'lucide-react';
+import {
+  loadBattleCompletenessAudit,
+  loadRulerCoverageAudit,
+} from '../../services/historicalDataService';
+import { BattleCompletenessAudit, RulerCoverageAudit } from '../../types';
 
 interface AboutDataModalProps {
   onClose: () => void;
 }
 
 export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
+  const [audit, setAudit] = useState<BattleCompletenessAudit | null>(null);
+  const [rulerAudit, setRulerAudit] = useState<RulerCoverageAudit | null>(null);
+
+  useEffect(() => {
+    loadBattleCompletenessAudit().then(setAudit);
+    loadRulerCoverageAudit().then(setRulerAudit);
+  }, []);
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md animate-fadeIn select-none">
+    <div className="fixed inset-0 z-[300] flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md animate-fadeIn select-none">
       <div className="w-full max-w-4xl max-h-[92vh] bg-charcoal-900 border border-gold/40 rounded-2xl shadow-2xl flex flex-col overflow-hidden">
         {/* Header */}
         <div className="p-4 sm:p-5 border-b border-charcoal-700 bg-charcoal-950 flex items-center justify-between">
@@ -17,7 +28,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
               <Info className="w-5 h-5 text-gold" />
             </div>
             <div>
-              <h3 className="font-serif font-bold text-lg text-parchment-50">
+              <h3 className="font-serif font-bold text-lg text-white">
                 About the Data & Cartographic Methodology
               </h3>
               <p className="text-xs text-parchment-400">
@@ -36,9 +47,18 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
 
         {/* Content Body */}
         <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-6 text-xs sm:text-sm text-parchment-200">
+          {/* Carved Stone Relief Official Emblem Banner */}
+          <div className="rounded-xl overflow-hidden border border-[#8f7141]/60 bg-[#120f0c] shadow-lg">
+            <img
+              src="/images/chronicles-logo-banner.jpg"
+              alt="Chronicles of Civilization engraved historical relief artwork showing ancient monuments, globe, compass, and hourglass"
+              className="w-full max-h-52 object-cover object-center"
+            />
+          </div>
+
           {/* Core Philosophy Banner */}
           <div className="p-4 rounded-xl bg-charcoal-950 border border-gold/30">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider mb-1 flex items-center gap-1.5">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider mb-1 flex items-center gap-1.5">
               <Scale className="w-4 h-4 text-gold" />
               <span>Historical Accuracy Over Visual Completeness</span>
             </h4>
@@ -49,70 +69,78 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
 
           {/* Primary GIS & Academic Datasets */}
           <div>
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider mb-2 flex items-center gap-1.5">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider mb-2 flex items-center gap-1.5">
               <Database className="w-4 h-4 text-gold" />
               <span>Primary Datasets & Attributions</span>
             </h4>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  Seshat Global History Databank / Cliopatria
+                <div className="font-serif font-bold text-white text-xs">
+                  Cliopatria — UC Merced GIS Center (Bennett et al. 2025)
                 </div>
-                <div className="text-[11px] text-gold/80 mt-0.5">License: Creative Commons Attribution 4.0 (CC BY 4.0)</div>
+                <div className="text-[11px] text-gold/80 mt-0.5">License: CC BY 4.0 · 3400 BCE – 2024 CE</div>
                 <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  Provides dated global polity polygons, political extent estimations, and imperial longevity records curated by Oxford University and the Evolution Institute.
+                  Provides aligned worldwide historical polity boundary snapshots and intervals, preserving Wikidata QID and SeshatID identifiers as external metadata.
                 </p>
               </div>
 
               <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  Natural Earth Cartographic Vectors
+                <div className="font-serif font-bold text-white text-xs">
+                  Pleiades Gazetteer of Past Places (ISAW NYU)
+                </div>
+                <div className="text-[11px] text-amber-300 mt-0.5">License: CC BY 3.0 · Ancient Cities &amp; Sites</div>
+                <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
+                  Authoritative scholarly gazetteer of ancient settlements, ports, sanctuaries, and forts with attested names and explicit positional precision metadata. Coverage is strongest in the Mediterranean, Near East, Europe, and North Africa.
+                </p>
+              </div>
+
+              <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
+                <div className="font-serif font-bold text-white text-xs">
+                  Natural Earth Cartographic Vectors (1:50m)
                 </div>
                 <div className="text-[11px] text-emerald-400 mt-0.5">License: Public Domain</div>
                 <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  Provides physical coastline, river basins, ocean bathymetry, and modern political reference layers curated by the North American Cartographic Information Society (NACIS).
+                  Provides physical coastlines, lakes, rivers, and modern country reference borders curated by the North American Cartographic Information Society (NACIS).
                 </p>
               </div>
 
               <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  Cambridge Ancient & Medieval History
+                <div className="font-serif font-bold text-white text-xs">
+                  Every Battle, The War Atlas, CDB90 &amp; HistWarDB
                 </div>
-                <div className="text-[11px] text-parchment-400 mt-0.5">Publisher: Cambridge University Press</div>
+                <div className="text-[11px] text-red-300 mt-0.5">
+                  Licenses: CC BY 4.0 · CC BY-SA 4.0 · CC0 1.0 · MIT (COW/GW excluded)
+                </div>
                 <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  The gold-standard reference series for dates, administrative structures, dynastic reigns, and regional campaigns across the Old World.
+                  {audit
+                    ? `${audit.totalBattles.toLocaleString()} indexed battles (${audit.wellDocumented.toLocaleString()} Well Documented, ${audit.partiallyDocumented.toLocaleString()} Partially Documented, ${audit.limitedHistoricalRecords.toLocaleString()} Limited Historical Records) plus 1,486 enriched wars with belligerent coalitions and uncertainty metadata.`
+                    : 'Geocoded historical battles combined with Purcell-Analytics War Atlas, CDB90 military studies, HistWarDB participations, and Wikipedia/Wikidata citations.'}
                 </p>
               </div>
 
               <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  Euratlas Historical GIS Vector Data
+                <div className="font-serif font-bold text-white text-xs">
+                  AWMC Geodata, CShapes 2.0 &amp; Supplemental Chronicles
                 </div>
-                <div className="text-[11px] text-parchment-400 mt-0.5">Author: Christos Nüssli</div>
+                <div className="text-[11px] text-amber-300 mt-0.5">
+                  Licenses: ODbL 1.0 (AWMC) · CC BY-NC-SA 4.0 (CShapes 2.0) · CC BY 4.0 · CC BY-SA 4.0 · MIT
+                </div>
                 <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  Georeferenced spatial reconstructions of European, Mediterranean, and Near Eastern administrative territories at century checkpoints.
+                  Integrates 3,165 AWMC ancient roads, 385 aqueducts/canals, 268 inland water polygons, 710 modern-era state border snapshots (1886–2019 CShapes 2.0, kept separate from Cliopatria with COW/GW codes stripped), 419 empire biographies (War Atlas / Chronology of Civilizations), and 192 curated global HistoryMap events.
                 </p>
               </div>
 
               <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  Correlates of War Project
+                <div className="font-serif font-bold text-white text-xs">
+                  WhoRuled &amp; Global Historical Rulers Corpus
                 </div>
-                <div className="text-[11px] text-sky-300 mt-0.5">Inter-State War Data v4.0 · MIDLOC v1.1</div>
-                <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  Provides inter-state war records and geocoded locations associated with militarized interstate disputes. Source codes and date precision are preserved; dispute locations are not presented as battle sites.
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-                <div className="font-serif font-bold text-parchment-100 text-xs">
-                  <a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer" className="hover:text-gold">
-                    Wikimedia Commons Historical Map Archive
-                  </a>
+                <div className="text-[11px] text-parchment-400 mt-0.5">
+                  Licenses: CC0 1.0 · CC BY 4.0 · CC BY-SA 4.0 · MIT · BSD-3-Clause
                 </div>
-                <div className="text-[11px] text-sky-300 mt-0.5">Per-file licenses and attribution shown with each result</div>
                 <p className="text-[11px] text-parchment-300 mt-1 leading-relaxed">
-                  Map search results and thumbnails are provided by the Wikimedia Commons API. Rights vary by file; consult the linked file page and license before reuse.
+                  {rulerAudit
+                    ? `${rulerAudit.uniqueRulerRecordsImported.toLocaleString()} verified sovereigns, monarchs, regents & leaders (${((rulerAudit.byCategory?.monarch || 0) + (rulerAudit.byCategory?.sovereign_ruler || 0)).toLocaleString()} monarchs/sovereigns, ${rulerAudit.femaleSovereignsCount.toLocaleString()} female sovereigns, ${rulerAudit.withPortraits.toLocaleString()} documented portraits/artifacts, ${rulerAudit.withBattleRelationships.toLocaleString()} battle-linked, ${rulerAudit.withDynastyLinks.toLocaleString()} dynasty-linked).`
+                    : 'Integrates WhoRuled, European Monarchies Timeline, Crusader Atlas, Padişahlar Atlası, Rulers of the Past / Ancient Egypt / Ancient Rome, Chinese History (24 Histories), De Imperatoribus Romanis / Nomisma, Archigos 4.1, and Wikidata SPARQL.'}
                 </p>
               </div>
             </div>
@@ -120,7 +148,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
 
           {/* Border Reconstruction Philosophy (Section 5) */}
           <div className="p-4 rounded-xl bg-charcoal-950 border border-charcoal-700 space-y-2">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider">
               Border Reconstruction Philosophy
             </h4>
             <p className="text-xs text-parchment-300 leading-relaxed">
@@ -148,7 +176,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
 
           {/* Standards & Flags Authentication (Section 27) */}
           <div className="p-4 rounded-xl bg-charcoal-950 border border-charcoal-700 space-y-1.5">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider">
               Historical Flags, Banners & Emblems
             </h4>
             <p className="text-xs text-parchment-300 leading-relaxed">
@@ -158,7 +186,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
 
           {/* Temporal Handling (Section 11) */}
           <div className="p-4 rounded-xl bg-charcoal-950 border border-charcoal-700 space-y-1.5">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider">
               Astronomical Temporal Indexing
             </h4>
             <p className="text-xs text-parchment-300 leading-relaxed">

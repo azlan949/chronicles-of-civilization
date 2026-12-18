@@ -3,29 +3,14 @@ import { setOptions, importLibrary } from '@googlemaps/js-api-loader';
 import { 
   YearSnapshot 
 } from '../../services/historyEngine';
-import { Polity, PolityTerritory, Battle, HistoricalEvent, CapitalCity, War } from '../../types';
+import { Polity, PolityTerritory, Battle, HistoricalEvent, CapitalCity, MapLayerState } from '../../types';
 import { POLITIES } from '../../data/polities';
-import { WARS } from '../../data/wars';
 import { MODERN_REFERENCE_BORDERS } from '../../data/modernWorldReference';
-import { COW_WAR_LOCATIONS, COWWarLocationRecord } from '../../data/cowWarLocations';
-import { SeshatTerritoryRecord } from '../../services/seshatApi';
 import { Key, AlertCircle, Sparkles, Globe } from 'lucide-react';
 
 interface GoogleHistoricalMapProps {
   snapshot: YearSnapshot;
-  activeLayers: {
-    territories: boolean;
-    borders: boolean;
-    capitals: boolean;
-    battles: boolean;
-    events: boolean;
-    campaigns: boolean;
-    modernBorders: boolean;
-    cowIncidents: boolean;
-    seshatTerritories: boolean;
-  };
-  isWarMode: boolean;
-  activeWarId?: string;
+  activeLayers: MapLayerState;
   selectedEntityId?: string;
   flyToCoords?: { coords: [number, number]; zoom: number; timestamp: number } | null;
   googleApiKey: string;
@@ -37,8 +22,6 @@ interface GoogleHistoricalMapProps {
   onSelectBattle: (battle: Battle) => void;
   onSelectEvent: (event: HistoricalEvent) => void;
   onSelectCapital: (capital: CapitalCity) => void;
-  onSelectCOWIncident: (incident: COWWarLocationRecord) => void;
-  onSelectSeshatTerritory: (territory: SeshatTerritoryRecord) => void;
   onMapClickCoordinates: (lat: number, lng: number) => void;
 }
 
@@ -79,8 +62,6 @@ const DARK_MUSEUM_STYLE: google.maps.MapTypeStyle[] = [
 export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
   snapshot,
   activeLayers,
-  isWarMode,
-  activeWarId,
   selectedEntityId,
   flyToCoords,
   googleApiKey,
@@ -92,8 +73,6 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
   onSelectBattle,
   onSelectEvent,
   onSelectCapital,
-  onSelectCOWIncident,
-  onSelectSeshatTerritory,
   onMapClickCoordinates
 }) => {
   const mapContainerRef = useRef<HTMLDivElement>(null);
@@ -106,7 +85,6 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
   const markersRef = useRef<google.maps.Marker[]>([]);
   const polylinesRef = useRef<google.maps.Polyline[]>([]);
   const modernPolygonsRef = useRef<google.maps.Polygon[]>([]);
-  const seshatPolygonsRef = useRef<google.maps.Polygon[]>([]);
 
   // Initialize Google Maps using the v2 functional API
   useEffect(() => {
@@ -145,22 +123,16 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
         google.maps.MapTypeId.ROADMAP;
 
       const map = new Map(mapContainerRef.current, {
-        // Keep the Google basemap to a single visible world instead of allowing
-        // the map to zoom out far enough for Google to repeat the world horizontally.
+        // Finite single-world viewport (Part 8.2: no repeated world copies horizontally)
         center: { lat: 20.0, lng: 0.0 },
-        zoom: 3,
-        minZoom: 3,
+        zoom: 2.3,
+        minZoom: 2,
         maxZoom: 8,
-        mapTypeId: mapType,
         restriction: {
-          latLngBounds: {
-            north: 85,
-            south: -85,
-            west: -179.999,
-            east: 179.999
-          },
-          strictBounds: true
+          latLngBounds: { north: 85, south: -85, west: -180, east: 180 },
+          strictBounds: true,
         },
+        mapTypeId: mapType,
         styles: googleMapType === 'dark_roadmap' ? DARK_MUSEUM_STYLE : undefined,
         disableDefaultUI: false,
         zoomControl: true,
@@ -259,8 +231,14 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
       const polity = POLITIES[terr.polityId];
       if (!polity) continue;
 
-      const coords = terr.geometry.coordinates[0] as number[][];
-      const paths = coords.map(([lng, lat]) => ({ lat, lng }));
+      const rings: number[][][] =
+        terr.geometry.type === 'MultiPolygon'
+          ? (terr.geometry.coordinates as number[][][][]).map((poly) => poly[0])
+          : [(terr.geometry.coordinates as number[][][])[0]];
+      const paths = rings
+        .filter((r) => Array.isArray(r) && r.length > 2)
+        .map((r) => r.map(([lng, lat]) => ({ lat, lng })));
+      if (paths.length === 0) continue;
 
       const isSelected = selectedEntityId === polity.id;
       const isCore = terr.controlType === 'core';
@@ -270,27 +248,11 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
       let strokeColor = isSelected ? '#d4af37' : polity.color;
       let strokeWeight = isSelected ? 3.5 : 1.5;
 
-      // War Mode combatant highlight
-      if (isWarMode && activeWarId) {
-        const war = WARS[activeWarId];
-        if (war) {
-          const combatant = war.combatants.find(c => c.polityId === polity.id);
-          if (combatant) {
-            fillColor = combatant.side === 'side_a' ? '#3b82f6' : '#ef4444';
-            fillOpacity = 0.6;
-            strokeColor = combatant.side === 'side_a' ? '#60a5fa' : '#f87171';
-            strokeWeight = 2.5;
-          } else {
-            fillOpacity = 0.1;
-          }
-        }
-      }
-
       const polygon = new google.maps.Polygon({
         paths,
         strokeColor,
-        strokeOpacity: 0.9,
-        strokeWeight,
+        strokeOpacity: activeLayers.borders ? 0.9 : 0,
+        strokeWeight: activeLayers.borders ? strokeWeight : 0,
         fillColor,
         fillOpacity,
         clickable: true,
@@ -323,7 +285,7 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
       polygon.setMap(map);
       polygonsRef.current.push(polygon);
     }
-  }, [snapshot.territories, activeLayers.territories, selectedEntityId, isWarMode, activeWarId, isLoaded]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [snapshot.territories, activeLayers.territories, activeLayers.borders, selectedEntityId, isLoaded]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // Render Modern Reference Borders
   useEffect(() => {
@@ -350,42 +312,6 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
     }
   }, [activeLayers.modernBorders, isLoaded]);
 
-  useEffect(() => {
-    if (!mapRef.current || !isLoaded) return;
-
-    seshatPolygonsRef.current.forEach(polygon => polygon.setMap(null));
-    seshatPolygonsRef.current = [];
-    if (!activeLayers.seshatTerritories) return;
-
-    for (const territory of snapshot.seshatTerritories || []) {
-      const polygons = territory.geom.type === 'Polygon'
-        ? [territory.geom.coordinates]
-        : territory.geom.coordinates;
-      const color = territory.colour && /^#[0-9a-f]{6}$/i.test(territory.colour)
-        ? territory.colour
-        : '#38bdf8';
-
-      for (const polygonCoordinates of polygons) {
-        const paths = polygonCoordinates.map(ring =>
-          ring.map(([lng, lat]) => ({ lat, lng }))
-        );
-        const polygon = new google.maps.Polygon({
-          paths,
-          strokeColor: color,
-          strokeOpacity: 0.85,
-          strokeWeight: 1.5,
-          fillColor: color,
-          fillOpacity: 0.12,
-          clickable: true,
-          zIndex: 1
-        });
-        polygon.addListener('click', () => onSelectSeshatTerritory(territory));
-        polygon.setMap(mapRef.current);
-        seshatPolygonsRef.current.push(polygon);
-      }
-    }
-  }, [snapshot.seshatTerritories, activeLayers.seshatTerritories, isLoaded, onSelectSeshatTerritory]);
-
   // Render Campaigns, Battles, Events, and Capitals
   useEffect(() => {
     if (!mapRef.current || !isLoaded) return;
@@ -397,8 +323,8 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
     polylinesRef.current = [];
 
     // 1. Campaign Polylines
-    if (activeLayers.campaigns || isWarMode) {
-      const warsToRender = isWarMode && activeWarId ? [WARS[activeWarId]].filter(Boolean) : snapshot.activeWars;
+    if (activeLayers.campaigns) {
+      const warsToRender = snapshot.activeWars;
       for (const war of warsToRender) {
         if (war.campaignMapVectors) {
           for (const vector of war.campaignMapVectors) {
@@ -467,30 +393,6 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
       }
     }
 
-    // 4. Correlates of War dispute location markers (⚑)
-    if (activeLayers.cowIncidents) {
-      for (const incident of COW_WAR_LOCATIONS) {
-        if (Math.abs(incident.year - snapshot.year) > 2) continue;
-        if (!Number.isFinite(incident.latitude) || !Number.isFinite(incident.longitude)) continue;
-
-        const marker = new google.maps.Marker({
-          position: { lat: incident.latitude, lng: incident.longitude },
-          map,
-          title: `⚑ ${incident.location || incident.measuringPoint} (${incident.year})`,
-          icon: {
-            path: google.maps.SymbolPath.CIRCLE,
-            scale: 7,
-            fillColor: '#38bdf8',
-            fillOpacity: 1,
-            strokeColor: '#075985',
-            strokeWeight: 2
-          }
-        });
-        marker.addListener('click', () => onSelectCOWIncident(incident));
-        markersRef.current.push(marker);
-      }
-    }
-
     // 4. Capital Markers (🏛)
     if (activeLayers.capitals) {
       for (const capItem of snapshot.activeCapitals) {
@@ -516,7 +418,7 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
         markersRef.current.push(marker);
       }
     }
-  }, [snapshot, activeLayers, isWarMode, activeWarId, isLoaded]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [snapshot, activeLayers, isLoaded]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // If no Google Maps API key provided yet, render prompt overlay
   if (!googleApiKey || googleApiKey.trim() === '') {
@@ -528,7 +430,7 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
           </div>
 
           <div>
-            <h3 className="font-serif font-bold text-lg text-parchment-50">
+            <h3 className="font-serif font-bold text-lg text-white">
               Google Maps Platform Integration
             </h3>
             <p className="text-xs text-parchment-300/80 mt-1 leading-relaxed">
@@ -537,8 +439,8 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
           </div>
 
           <div className="p-3 rounded-lg bg-charcoal-950 border border-charcoal-800 text-xs text-parchment-300 text-left space-y-1.5">
-            <div className="flex items-center gap-1.5 text-gold font-serif font-bold text-[11px]">
-              <Sparkles className="w-3.5 h-3.5" />
+            <div className="flex items-center gap-1.5 text-[#E6EAF0] font-serif font-bold text-[11px]">
+              <Sparkles className="w-3.5 h-3.5 text-gold" />
               <span>Available Google Maps Features:</span>
             </div>
             <ul className="list-disc pl-4 space-y-0.5 text-[11px] text-parchment-400">
@@ -566,7 +468,7 @@ export const GoogleHistoricalMap: React.FC<GoogleHistoricalMapProps> = ({
       <div className="relative w-full h-full bg-charcoal-950 flex flex-col items-center justify-center p-6 text-center select-none">
         <div className="max-w-md p-6 rounded-2xl bg-charcoal-900 border border-red-500/50 shadow-2xl space-y-3">
           <AlertCircle className="w-10 h-10 text-red-400 mx-auto" />
-          <h3 className="font-serif font-bold text-base text-parchment-50">
+          <h3 className="font-serif font-bold text-base text-white">
             Google Maps API Error
           </h3>
           <p className="text-xs text-red-300 leading-relaxed">

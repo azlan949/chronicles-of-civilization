@@ -9,6 +9,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'October 1, 331 BCE',
     locationName: 'Near Tel Gomel / ancient Arbela (modern northern Iraq)',
     coordinates: [36.36, 43.15],
+    sideAId: 'macedon',
+    sideBId: 'achaemenid',
+    winningSideId: 'macedon',
+    losingSideId: 'achaemenid',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'macedon',
@@ -42,6 +50,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'April 6 – May 29, 1453 CE',
     locationName: 'Theodosian Walls, Constantinople (modern Istanbul, Turkey)',
     coordinates: [41.015, 28.932],
+    sideAId: 'ottoman_empire',
+    sideBId: 'byzantine_empire',
+    winningSideId: 'ottoman_empire',
+    losingSideId: 'byzantine_empire',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'ottoman_empire',
@@ -75,6 +91,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'December 2, 1805 CE',
     locationName: 'Slavkov u Brna (Austerlitz), Moravia (modern Czech Republic)',
     coordinates: [49.13, 16.76],
+    sideAId: 'napoleonic_france',
+    sideBId: 'third_coalition_austria_russia',
+    winningSideId: 'napoleonic_france',
+    losingSideId: 'third_coalition_austria_russia',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'napoleonic_france',
@@ -108,6 +132,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: '1214–1215 CE',
     locationName: 'Zhongdu (modern Beijing, China)',
     coordinates: [39.90, 116.40],
+    sideAId: 'mongol_empire',
+    sideBId: 'jurchen_jin',
+    winningSideId: 'mongol_empire',
+    losingSideId: 'jurchen_jin',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'mongol_empire',
@@ -141,6 +173,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'May 31, 1223 CE',
     locationName: 'Kalmius River region, modern Donetsk Oblast, Ukraine',
     coordinates: [47.25, 37.50],
+    sideAId: 'mongol_empire',
+    sideBId: 'kievan_rus_cuman_coalition',
+    winningSideId: 'mongol_empire',
+    losingSideId: 'kievan_rus_cuman_coalition',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'mongol_empire',
@@ -174,6 +214,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'August or September, 490 BCE',
     locationName: 'Marathon plain, Attica, Greece',
     coordinates: [38.118, 23.978],
+    sideAId: 'athens_plataea',
+    sideBId: 'achaemenid',
+    winningSideId: 'athens_plataea',
+    losingSideId: 'achaemenid',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'macedon', // Representing Greek poleis
@@ -207,6 +255,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'June 18, 1815 CE',
     locationName: 'Near Waterloo / Mont-Saint-Jean, Belgium',
     coordinates: [50.68, 4.41],
+    sideAId: 'napoleonic_france',
+    sideBId: 'seventh_coalition',
+    winningSideId: 'seventh_coalition',
+    losingSideId: 'napoleonic_france',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'napoleonic_france',
@@ -239,6 +295,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'July 751 CE',
     locationName: 'Near Atlakh on the Talas River, Central Asia (site approximate)',
     coordinates: [42.525, 72.233],
+    sideAId: 'abbasid_caliphate',
+    sideBId: 'tang_dynasty',
+    winningSideId: 'abbasid_caliphate',
+    losingSideId: 'tang_dynasty',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'medium',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'abbasid_caliphate',
@@ -268,6 +332,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'June 23, 1757 CE',
     locationName: 'Plassey (Palashi), Bengal, India',
     coordinates: [23.80, 88.25],
+    sideAId: 'east_india_company',
+    sideBId: 'nawab_of_bengal',
+    winningSideId: 'east_india_company',
+    losingSideId: 'nawab_of_bengal',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'british_empire',
@@ -300,6 +372,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'October 22-23, 1764 CE',
     locationName: 'Buxar, Bihar, India',
     coordinates: [25.567, 83.983],
+    sideAId: 'east_india_company',
+    sideBId: 'mughal_bengal_awadh_alliance',
+    winningSideId: 'east_india_company',
+    losingSideId: 'mughal_bengal_awadh_alliance',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'british_empire',
@@ -333,6 +413,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'October 21, 1805 CE',
     locationName: 'Cape Trafalgar, off the coast of Cadiz, Spain',
     coordinates: [36.25, -6.20],
+    sideAId: 'british_empire',
+    sideBId: 'franco_spanish_fleet',
+    winningSideId: 'british_empire',
+    losingSideId: 'franco_spanish_fleet',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'british_empire',
@@ -366,6 +454,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'May 334 BCE',
     locationName: 'Granicus (Biga) River crossing near Gümüşçay, northwestern Anatolia',
     coordinates: [40.317, 27.281],
+    sideAId: 'macedon',
+    sideBId: 'achaemenid',
+    winningSideId: 'macedon',
+    losingSideId: 'achaemenid',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'macedon',
@@ -396,6 +492,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'November 333 BCE',
     locationName: 'Near the Pinarus River, close to modern İskenderun, Turkey',
     coordinates: [36.753, 36.192],
+    sideAId: 'macedon',
+    sideBId: 'achaemenid',
+    winningSideId: 'macedon',
+    losingSideId: 'achaemenid',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'macedon',
@@ -426,6 +530,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'May 326 BCE (approximate)',
     locationName: 'Hydaspes (Jhelum) River, Punjab, in modern Pakistan',
     coordinates: [32.828, 73.639],
+    sideAId: 'macedon',
+    sideBId: 'paurava_kingdom',
+    winningSideId: 'macedon',
+    losingSideId: 'paurava_kingdom',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'macedon',
@@ -456,6 +568,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'November 10, 1444 CE',
     locationName: 'Near Varna, present-day Bulgaria',
     coordinates: [43.210, 27.915],
+    sideAId: 'kingdom_of_hungary',
+    sideBId: 'ottoman_empire',
+    winningSideId: 'ottoman_empire',
+    losingSideId: 'kingdom_of_hungary',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'kingdom_of_hungary',
@@ -486,6 +606,13 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'September 7, 1812 CE (August 26, Old Style)',
     locationName: 'Near Borodino, west of Moscow, Russian Empire',
     coordinates: [55.525, 35.817],
+    sideAId: 'napoleonic_france',
+    sideBId: 'russian_empire',
+    outcome: 'Disputed',
+    outcomeClassification: 'disputed',
+    outcomeConfidence: 'disputed',
+    verificationStatus: 'disputed',
+    perspectiveNotes: 'French forces held the battlefield after fierce assaults while the Russian army withdrew intact; historians debate whether tactical occupation constituted a French victory or strategic Russian preservation.',
     combatants: [
       {
         polityId: 'napoleonic_france',
@@ -517,6 +644,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'October 16-19, 1813 CE',
     locationName: 'Leipzig, Saxony (modern Germany)',
     coordinates: [51.340, 12.373],
+    sideAId: 'napoleonic_france',
+    sideBId: 'sixth_coalition',
+    winningSideId: 'sixth_coalition',
+    losingSideId: 'napoleonic_france',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'napoleonic_france',
@@ -547,6 +682,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'September 3, 1260 CE',
     locationName: 'Ayn Jalut spring, Jezreel Valley, present-day Israel',
     coordinates: [32.551, 35.357],
+    sideAId: 'mamluk_sultanate',
+    sideBId: 'mongol_empire',
+    winningSideId: 'mamluk_sultanate',
+    losingSideId: 'mongol_empire',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'mamluk_sultanate',
@@ -576,6 +719,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'January-February 1258 CE',
     locationName: 'Baghdad, Iraq',
     coordinates: [33.315, 44.366],
+    sideAId: 'mongol_empire',
+    sideBId: 'abbasid_caliphate',
+    winningSideId: 'mongol_empire',
+    losingSideId: 'abbasid_caliphate',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'mongol_empire',
@@ -606,6 +757,13 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'July 1-November 18, 1916 CE',
     locationName: 'Somme River valley, Picardy, France',
     coordinates: [50.016, 2.698],
+    sideAId: 'anglo_french_entente',
+    sideBId: 'german_empire',
+    outcome: 'Inconclusive',
+    outcomeClassification: 'indecisive',
+    outcomeConfidence: 'medium',
+    verificationStatus: 'corroborated',
+    perspectiveNotes: 'Mixed tactical and strategic assessments: Allied forces advanced roughly 10 km at immense cost and relieved pressure on Verdun, while Germany held major defensive belts.',
     combatants: [
       {
         polityId: 'british_empire',
@@ -643,6 +801,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'August 1942-February 2, 1943 CE',
     locationName: 'Stalingrad (now Volgograd), Soviet Union',
     coordinates: [48.708, 44.514],
+    sideAId: 'soviet_union',
+    sideBId: 'nazi_germany',
+    winningSideId: 'soviet_union',
+    losingSideId: 'nazi_germany',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'soviet_union',
@@ -675,6 +841,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'December 16, 1944-January 25, 1945 CE',
     locationName: 'Ardennes region of Belgium and Luxembourg',
     coordinates: [50.004, 5.720],
+    sideAId: 'allied_western_front',
+    sideBId: 'nazi_germany',
+    winningSideId: 'allied_western_front',
+    losingSideId: 'nazi_germany',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'united_states',
@@ -711,6 +885,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'June 3-7, 1942 CE',
     locationName: 'Near Midway Atoll, central Pacific',
     coordinates: [30.000, -178.000],
+    sideAId: 'united_states',
+    sideBId: 'empire_of_japan',
+    winningSideId: 'united_states',
+    losingSideId: 'empire_of_japan',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'united_states',
@@ -742,6 +924,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'February 26, 1991 CE',
     locationName: 'Southern Iraq, near the 73 Easting grid line',
     coordinates: [29.845, 46.791],
+    sideAId: 'gulf_war_coalition',
+    sideBId: 'republic_of_iraq',
+    winningSideId: 'gulf_war_coalition',
+    losingSideId: 'republic_of_iraq',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'united_states',
@@ -778,6 +968,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'April 3-12, 2003 CE',
     locationName: 'Baghdad, Iraq',
     coordinates: [33.315, 44.366],
+    sideAId: 'us_led_coalition',
+    sideBId: 'republic_of_iraq',
+    winningSideId: 'us_led_coalition',
+    losingSideId: 'republic_of_iraq',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'united_states',
@@ -809,6 +1007,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'February 24-April 2, 2022 CE',
     locationName: 'Kyiv and surrounding Kyiv Oblast, Ukraine',
     coordinates: [50.450, 30.523],
+    sideAId: 'ukraine',
+    sideBId: 'russian_federation',
+    winningSideId: 'ukraine',
+    losingSideId: 'russian_federation',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
     combatants: [
       {
         polityId: 'ukraine',
@@ -841,6 +1047,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'February 24-May 20, 2022 CE',
     locationName: 'Mariupol, Ukraine',
     coordinates: [47.098, 37.610],
+    sideAId: 'ukraine',
+    sideBId: 'russian_federation',
+    winningSideId: 'russian_federation',
+    losingSideId: 'ukraine',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'high',
+    verificationStatus: 'corroborated',
     combatants: [
       {
         polityId: 'ukraine',
@@ -873,6 +1087,15 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'July 2022-May 20, 2023 CE',
     locationName: 'Bakhmut, Donetsk Oblast, Ukraine',
     coordinates: [48.583, 38.000],
+    sideAId: 'ukraine',
+    sideBId: 'russian_federation',
+    winningSideId: 'russian_federation',
+    losingSideId: 'ukraine',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'medium',
+    verificationStatus: 'corroborated',
+    perspectiveNotes: 'Tactical capture of Bakhmut by Russian and Wagner Group forces; observers debate whether attrition losses outweighed strategic gains.',
     combatants: [
       {
         polityId: 'ukraine',
@@ -905,6 +1128,14 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'October 10, 2023-February 17, 2024 CE',
     locationName: 'Avdiivka, Donetsk Oblast, Ukraine',
     coordinates: [48.130, 37.770],
+    sideAId: 'ukraine',
+    sideBId: 'russian_federation',
+    winningSideId: 'russian_federation',
+    losingSideId: 'ukraine',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'medium',
+    verificationStatus: 'corroborated',
     combatants: [
       {
         polityId: 'ukraine',
@@ -937,6 +1168,15 @@ export const BATTLES: Record<string, Battle> = {
     dateString: 'July 2024-February 2026 CE',
     locationName: 'Pokrovsk and Myrnohrad, Donetsk Oblast, Ukraine',
     coordinates: [48.283, 37.183],
+    sideAId: 'ukraine',
+    sideBId: 'russian_federation',
+    winningSideId: 'russian_federation',
+    losingSideId: 'ukraine',
+    outcome: 'Victory',
+    outcomeClassification: 'victory',
+    outcomeConfidence: 'low',
+    verificationStatus: 'single_source',
+    perspectiveNotes: 'Battlefield capture of Pokrovsk and Myrnohrad reported by ISW (Feb 2026); wider operational impact within the ongoing Russo-Ukrainian war remains unsettled.',
     combatants: [
       {
         polityId: 'ukraine',
@@ -958,5 +1198,93 @@ export const BATTLES: Record<string, Battle> = {
     uncertaintyDisputed: 'Front-line control changed repeatedly and claims of encirclement, capture, and losses were contested. This record reflects the reported capture by February 2026, not a conclusion of the wider war.',
     casualtyEstimate: 'No independently verified comprehensive casualty total is available.',
     sourceIds: ['isw_pokrovsk_2026']
+  },
+
+  'battle_of_otlukbeli': {
+    id: 'battle_of_otlukbeli',
+    name: 'Battle of Otlukbeli',
+    alternativeNames: ['Otlukbeli Meydan Muharebesi', 'Battle of Başkent', 'Battle of Tercan'],
+    year: 1473,
+    dateString: 'August 11, 1473 CE',
+    locationName: 'Otlukbeli (near Tercan and Erzincan), Eastern Anatolia, present-day Turkey',
+    coordinates: [39.97361, 40.02222],
+    historicalRegion: 'Anatolia / Middle East',
+    presentDayCountry: 'Turkey',
+    sideAId: 'ottoman_empire',
+    sideBId: 'aq_qoyunlu',
+    winningSideId: 'ottoman_empire',
+    losingSideId: 'aq_qoyunlu',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
+    combatants: [
+      {
+        polityId: 'ottoman_empire',
+        label: 'Ottoman Empire',
+        commanders: ['Sultan Mehmed II (Mehmed the Conqueror)', 'Şehzade Mustafa', 'Şehzade Bayezid', 'Davud Pasha', 'Gedik Ahmed Pasha', 'Mahmud Pasha'],
+        estimatedStrength: 'Approx. 70,000–100,000 soldiers (historians often cite ~85,000, including Janissary musketeers and field artillery)'
+      },
+      {
+        polityId: 'aq_qoyunlu',
+        label: 'Aq Qoyunlu Confederation',
+        commanders: ['Uzun Hasan', 'Ughurlu Muhammad', 'Zayn-al-Abidin Mirza †', 'Pir Ahmed'],
+        estimatedStrength: 'Contemporary chronicles claim 70,000–300,000 (largely Turkmen light and heavy cavalry; exact modern figure uncertain)'
+      }
+    ],
+    result: 'Decisive Ottoman victory; Uzun Hasan defeated and Ottoman control confirmed across Anatolia.',
+    background: 'Competition between Ottoman Sultan Mehmed II and Aq Qoyunlu ruler Uzun Hasan intensified over Karaman, Trabzon (conquered by the Ottomans in 1461), and Aq Qoyunlu diplomatic alliances with Venice and European powers aiming to supply firearms against the Ottomans.',
+    forces: 'Disciplined Ottoman standing forces, Janissary infantry armed with arquebuses, and mobile wagon-fortified cannon batteries vs. Uzun Hasan\'s predominantly traditional Turkmen cavalry confederation.',
+    strategy: 'Mehmed II marched deep into eastern Anatolia to force a pitched battle near Erzincan after an earlier Aq Qoyunlu vanguard clash near Malatya (August 1, 1473), anchoring his center behind artillery and firearms rather than engaging solely in cavalry skirmishes.',
+    course: 'On August 11, 1473, Ottoman right and left flanks commanded by princes Mustafa and Bayezid alongside concentrated gunpowder artillery volleys shattered the Aq Qoyunlu cavalry charges. Uzun Hasan\'s son Zayn-al-Abidin was killed, senior commanders were captured, and Uzun Hasan fled the field.',
+    significance: 'Halted Aq Qoyunlu westward expansion into Anatolia, secured eastern frontier fortresses such as Şebinkarahisar, and paved the way for Aq Qoyunlu internal fragmentation and eventual overthrow by the Safavids.',
+    consequences: 'Uzun Hasan relinquished claims west of the Euphrates; Ottoman hegemony in Anatolia remained unchallenged from the east until the rise of the Safavid dynasty under Shah Ismail.',
+    uncertaintyDisputed: 'Exact troop counts (particularly high figures of 200,000–300,000 cited in some medieval chronicles for Aq Qoyunlu forces) are treated with scholarly caution; the decisive Ottoman victory is unanimously attested.',
+    casualtyEstimate: 'Early chronicle accounts report heavy Aq Qoyunlu losses and several thousand Ottoman casualties, though exact statistical counts cannot be independently audited.',
+    sourceIds: ['tdv_islam_ansiklopedisi_otlukbeli', 'iranica_aq_qoyunlu', 'msb_otlukbeli_1473', 'babinger_mehmed_1992']
+  },
+
+  'battle_badr': {
+    id: 'battle_badr',
+    name: 'Battle of Badr',
+    alternativeNames: ['Yawm al-Furqan (The Day of the Criterion)', 'Ghazwat Badr'],
+    year: 624,
+    dateString: 'March 13, 624 CE (17 Ramadan 2 AH)',
+    locationName: 'Wells of Badr, Hejaz, present-day Saudi Arabia',
+    coordinates: [23.73333, 38.76667],
+    historicalRegion: 'Arabian Peninsula / Hejaz',
+    presentDayCountry: 'Saudi Arabia',
+    sideAId: 'first_islamic_state',
+    sideBId: 'quraysh',
+    winningSideId: 'first_islamic_state',
+    losingSideId: 'quraysh',
+    outcome: 'Victory',
+    outcomeClassification: 'decisive',
+    outcomeConfidence: 'high',
+    verificationStatus: 'verified',
+    combatants: [
+      {
+        polityId: 'first_islamic_state',
+        label: 'Muslims of Medina (First Islamic State)',
+        commanders: ['Muhammad', 'Hamza ibn Abd al-Muttalib', 'Ali ibn Abi Talib', 'Abu Bakr', 'Umar ibn al-Khattab', 'Sa\'d ibn Mu\'adh'],
+        estimatedStrength: 'Approx. 313 men (Muhajirun and Medinese Ansar), 2 horses, 70 camels'
+      },
+      {
+        polityId: 'quraysh',
+        label: 'Quraysh of Mecca',
+        commanders: ['Amr ibn Hisham (Abu Jahl) †', 'Utba ibn Rabi\'a †', 'Shaybah ibn Rabi\'ah †', 'Umayya ibn Khalaf †', 'Al-Walid ibn Utba †'],
+        estimatedStrength: 'Approx. 600–1,000 fighters (commonly cited ~950–1,000), ~100 horses, 170 camels'
+      }
+    ],
+    result: 'Decisive victory for the Muslims of Medina; Quraysh leadership suffered severe losses and withdrew.',
+    background: 'Following years of persecution in Mecca and the Hijrah (migration) to Medina in 622 CE, tensions escalated after Meccans confiscated Muslim property. In early 624 CE, a force from Medina marched to intercept a major Quraysh trade caravan returning from Syria.',
+    forces: 'A small, lightly equipped Muslim force comprising Meccan emigrants (Muhajirun) and Medinese allies (Ansar of Aws and Khazraj) opposed a significantly larger, heavily armed Quraysh relief army mobilized from Mecca.',
+    strategy: 'Advised by al-Hubab ibn al-Mundhir, Muhammad positioned the Muslim forces to control the strategic water wells at Badr and formed compact, disciplined defensive ranks facing westward rather than dispersing in traditional tribal skirmishing.',
+    course: 'After opening duels in which Muslim champions Hamza, Ali, and Ubayda ibn al-Harith prevailed against Quraysh notables, a general engagement broke out. Despite numerical inferiority, coordinated Muslim ranks broke Quraysh morale, killing key Meccan commanders including Amr ibn Hisham (Abu Jahl).',
+    significance: 'Transformed the nascent Medinese community into a recognized political and military power in western Arabia and set the trajectory of the Muslim–Quraysh conflict until the conquest of Mecca (630 CE).',
+    consequences: 'Quraysh lost numerous senior elders and prestige; roughly 70 Meccan captives were taken and mostly ransomed, while Medina\'s internal unity and regional alliances strengthened markedly.',
+    uncertaintyDisputed: 'Traditional early Arabic historiography supplies nearly all narrative details, with minor variations across chronicles regarding Quraysh contingent sizes (600–1,000); the Muslim victory is undisputed across historical scholarship.',
+    casualtyEstimate: 'Muslims of Medina: 14 killed (6 Muhajirun, 8 Ansar). Quraysh of Mecca: approx. 70 killed and 70 captured in traditional historical accounts.',
+    sourceIds: ['oxford_badr_624', 'islam_museum_badr', 'watt_muhammad_medina']
   }
 };

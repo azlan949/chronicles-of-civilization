@@ -3,15 +3,51 @@ import { HistoricalSource } from '../types';
 export const HISTORICAL_SOURCES: Record<string, HistoricalSource> = {
   'seshat_cliopatria': {
     id: 'seshat_cliopatria',
-    title: 'Cliopatria / Seshat Global History Databank Polities and Territorial GIS',
-    author: 'Seshat Project & Cliopatria GIS Research Group',
-    institution: 'Evolution Institute & Oxford University',
-    publication: 'Cliopatria Spatial History Project',
-    year: 2023,
-    doiOrUrl: 'https://seshatdatabank.info',
+    title: 'Cliopatria Aligned Historical Polity Boundaries (v1.2 / v0.2)',
+    author: 'Bennett, J. S., Mutch, E., Tollefson, A., UC Merced GIS Center et al.',
+    institution: 'UC Merced Library GIS Center & Seshat Global History Databank',
+    publication: 'Scientific Data 12, 247 (2025) & UC Merced Aligned Cliopatria',
+    year: 2025,
+    doiOrUrl: 'https://github.com/ucmerced-giscenter/cliopatria',
     type: 'gis_dataset',
     license: 'CC BY 4.0',
-    attributionNote: 'Cliopatria polity boundary historical reconstructions licensed under Creative Commons Attribution 4.0 International.'
+    attributionNote: 'Cliopatria historical polity boundary reconstructions (3400 BCE – 2024 CE) licensed under CC BY 4.0. External Wikidata and SeshatID identifiers preserved as metadata.'
+  },
+  'pleiades_gazetteer': {
+    id: 'pleiades_gazetteer',
+    title: 'Pleiades: A Gazetteer of Past Places',
+    author: 'Elliott, T., Becker, J., Gillies, S., et al. (ISAW NYU)',
+    institution: 'Institute for the Study of the Ancient World (NYU) & Ancient World Mapping Center',
+    publication: 'Pleiades Datasets v4.1',
+    year: 2025,
+    doiOrUrl: 'https://pleiades.stoa.org',
+    type: 'gis_dataset',
+    license: 'CC BY 3.0',
+    attributionNote: 'Pleiades ancient place resources, attested toponyms, and positional precision metadata distributed under CC BY 3.0.'
+  },
+  'every_battle_wikidata': {
+    id: 'every_battle_wikidata',
+    title: 'Every Battle in History: Five Thousand Years of Battles in Wikidata',
+    author: 'Hotham, Tristan',
+    institution: 'Independent Research / Wikidata QLever Extract',
+    publication: 'Zenodo (DOI: 10.5281/zenodo.23857870)',
+    year: 2026,
+    doiOrUrl: 'https://doi.org/10.5281/zenodo.23857870',
+    type: 'gis_dataset',
+    license: 'CC BY 4.0 (Wikidata CC0 source)',
+    attributionNote: 'Geocoded historical battle records (3001 BCE – 2026 CE) derived from Wikidata via Every Battle; reflects documented coverage and Euro-modern weighting caveats.'
+  },
+  'whoruled_dataset': {
+    id: 'whoruled_dataset',
+    title: 'WhoRuled Historical Sovereigns & Offices Dataset',
+    author: 'Sijwali, Nitin & Contributors',
+    institution: 'WhoRuled Project',
+    publication: 'WhoRuled Open Historical Atlas',
+    year: 2026,
+    doiOrUrl: 'https://github.com/nsijwali/WhoRuled',
+    type: 'gis_dataset',
+    license: 'CC0 1.0 / CC BY-SA 4.0',
+    attributionNote: 'Source-cited historical ruler and officeholder timelines keyed by Wikidata QID.'
   },
   'natural_earth': {
     id: 'natural_earth',
@@ -180,5 +216,131 @@ export const HISTORICAL_SOURCES: Record<string, HistoricalSource> = {
     publication: 'Osman\'s Dream: The History of the Ottoman Empire',
     year: 2006,
     type: 'academic_book'
+  },
+  'tdv_islam_ansiklopedisi_otlukbeli': {
+    id: 'tdv_islam_ansiklopedisi_otlukbeli',
+    title: 'Otlukbeli Savaşı',
+    author: 'Tansel, Selahattin / TDV İslâm Araştırmaları Merkezi',
+    institution: 'Türkiye Diyanet Vakfı (TDV İslâm Ansiklopedisi)',
+    publication: 'TDV İslâm Ansiklopedisi, Vol. 34',
+    year: 2007,
+    doiOrUrl: 'https://islamansiklopedisi.org.tr/otlukbeli-savasi',
+    type: 'academic_book'
+  },
+  'iranica_aq_qoyunlu': {
+    id: 'iranica_aq_qoyunlu',
+    title: 'Āq Qoyunlū',
+    author: 'Quiring-Zoche, R.',
+    institution: 'Columbia University / Encyclopaedia Iranica Foundation',
+    publication: 'Encyclopaedia Iranica, Vol. II, Fasc. 2',
+    year: 1986,
+    doiOrUrl: 'https://www.iranicaonline.org/articles/aq-qoyunlu/',
+    type: 'academic_book'
+  },
+  'msb_otlukbeli_1473': {
+    id: 'msb_otlukbeli_1473',
+    title: 'Türk Silahlı Kuvvetleri Tarihi: Otlukbeli Meydan Muharebesi (11 Ağustos 1473)',
+    author: 'Genelkurmay Askerî Tarih ve Stratejik Etüt (ATASE) Başkanlığı',
+    institution: 'Republic of Türkiye Ministry of National Defence (MSB)',
+    publication: 'MSB Askerî Tarih Arşivi',
+    year: 1986,
+    doiOrUrl: 'https://www.msb.gov.tr/Content/Upload/Docs/askeritariharsiv/37_tskt_otlukbeli_11_agu_1473.pdf',
+    type: 'primary_source'
+  },
+  'babinger_mehmed_1992': {
+    id: 'babinger_mehmed_1992',
+    title: 'Mehmed the Conqueror and His Time',
+    author: 'Babinger, Franz (trans. Ralph Manheim)',
+    institution: 'Princeton University Press',
+    publication: 'Princeton University Press',
+    year: 1992,
+    type: 'academic_book'
+  },
+  'oxford_badr_624': {
+    id: 'oxford_badr_624',
+    title: 'The Battle of Badr and Early Islamic Military Historiography',
+    author: 'Oxford Academic Historical Reference',
+    institution: 'Oxford University Press',
+    publication: 'Oxford Academic Monographs / Encyclopaedia of Islam Tradition',
+    year: 2024,
+    doiOrUrl: 'https://academic.oup.com/book/57350/chapter-abstract/464644817',
+    type: 'academic_book'
+  },
+  'islam_museum_badr': {
+    id: 'islam_museum_badr',
+    title: 'Battle of Badr (17 Ramadan 2 AH / 624 CE)',
+    author: 'Islam Museum Curatorial Historical Archive',
+    institution: 'Islam Museum',
+    publication: 'Islam Museum Historical Events Registry',
+    year: 2024,
+    doiOrUrl: 'https://islam.museum/en/event/battle-of-badr/',
+    type: 'museum_archive'
+  },
+  'watt_muhammad_medina': {
+    id: 'watt_muhammad_medina',
+    title: 'Muhammad at Medina',
+    author: 'Watt, W. Montgomery',
+    institution: 'University of Edinburgh / Oxford University Press',
+    publication: 'Clarendon Press',
+    year: 1956,
+    type: 'academic_book'
+  },
+  'quran_primary_context': {
+    id: 'quran_primary_context',
+    title: 'The Qur\'an (Scriptural Context for Early Islamic History)',
+    author: 'Primary Islamic Scripture',
+    institution: 'Early Islamic Community',
+    publication: 'Surahs 96, 3, 8, 33, 48, 5, 110 (Contextual Historical References)',
+    type: 'primary_source'
+  },
+  'authenticated_hadith_collections': {
+    id: 'authenticated_hadith_collections',
+    title: 'Canonical Hadith Collections (Sahih al-Bukhari & Sahih Muslim)',
+    author: 'Al-Bukhari & Muslim ibn al-Hajjaj',
+    institution: 'Classical Hadith Criticism & Isnad Verification Tradition',
+    publication: 'Al-Jami al-Sahih',
+    type: 'primary_source'
+  },
+  'sirah_maghazi_tradition': {
+    id: 'sirah_maghazi_tradition',
+    title: 'Early Sirah and Maghazi Literature (Sirat Rasul Allah & Kitab al-Maghazi)',
+    author: 'Ibn Ishaq / Ibn Hisham & al-Waqidi',
+    institution: 'Early Arabic Historiographical Tradition (Critically Evaluated)',
+    publication: 'Dar al-Ma\'arif / Guillaume Trans. (Oxford)',
+    type: 'primary_source'
+  },
+  'britannica_muhammad': {
+    id: 'britannica_muhammad',
+    title: 'Muhammad | Biography, History, & Facts',
+    author: 'Watt, W. Montgomery & Nicolai Sinai',
+    institution: 'Encyclopaedia Britannica',
+    doiOrUrl: 'https://www.britannica.com/biography/Muhammad',
+    type: 'academic_book'
+  },
+  'cambridge_history_islam_rise': {
+    id: 'cambridge_history_islam_rise',
+    title: 'The New Cambridge History of Islam, Vol. 1: The Rise of Islam',
+    author: 'Robinson, Chase F. (ed.) & Ella Landau-Tasseron',
+    institution: 'Cambridge University Press',
+    doiOrUrl: 'https://www.cambridge.org/core/books/new-cambridge-history-of-islam/',
+    year: 2010,
+    type: 'academic_book'
+  },
+  'openstax_rise_of_islam': {
+    id: 'openstax_rise_of_islam',
+    title: 'The Rise and Message of Islam (World History, Vol. 1, Sec. 11.1)',
+    author: 'OpenStax World History Editorial Team',
+    institution: 'Rice University / OpenStax',
+    doiOrUrl: 'https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam',
+    license: 'CC BY 4.0',
+    type: 'academic_book'
+  },
+  'pbs_muhammad_timeline': {
+    id: 'pbs_muhammad_timeline',
+    title: 'Muhammad: Legacy of a Prophet — Historical Timeline',
+    author: 'PBS Documentary Historical Advisory',
+    institution: 'Public Broadcasting Service (PBS)',
+    doiOrUrl: 'https://www.pbs.org/muhammad/timeline_html.shtml',
+    type: 'museum_archive'
   }
 };

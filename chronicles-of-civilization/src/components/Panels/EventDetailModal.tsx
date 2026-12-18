@@ -1,24 +1,32 @@
 import React from 'react';
-import { X, Calendar, MapPin, Users, Award, BookOpen, ChevronRight } from 'lucide-react';
+import { X, MapPin, Users, Award, BookOpen, ChevronRight, Crown, Swords, Compass } from 'lucide-react';
 import { HistoricalEvent } from '../../types';
 import { POLITIES } from '../../data/polities';
+import { RULERS } from '../../data/rulers';
+import { WARS } from '../../data/wars';
 import { HISTORICAL_SOURCES } from '../../data/sources';
 
 interface EventDetailModalProps {
   event: HistoricalEvent;
   onClose: () => void;
   onOpenEntity: (polityId: string) => void;
+  onOpenRuler?: (rulerId: string) => void;
+  onOpenWar?: (warId: string) => void;
+  onFocusLocation?: (year: number, coords: [number, number]) => void;
 }
 
 export const EventDetailModal: React.FC<EventDetailModalProps> = ({
   event,
   onClose,
-  onOpenEntity
+  onOpenEntity,
+  onOpenRuler,
+  onOpenWar,
+  onFocusLocation,
 }) => {
   const sources = event.sourceIds.map(sId => HISTORICAL_SOURCES[sId]).filter(Boolean);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-md animate-fadeIn select-none">
+    <div className="fixed inset-0 z-[300] flex items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-md animate-fadeIn select-none">
       <div className="w-full max-w-2xl max-h-[85vh] bg-charcoal-900 border border-gold/40 rounded-2xl shadow-2xl flex flex-col overflow-hidden">
         {/* Header */}
         <div className="p-4 sm:p-5 border-b border-charcoal-700 bg-charcoal-950 flex items-start justify-between">
@@ -30,7 +38,7 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
               <span className="text-[10px] uppercase font-serif tracking-widest text-gold px-2 py-0.5 rounded bg-charcoal-800 border border-gold/20">
                 {event.category} Event
               </span>
-              <h3 className="font-serif font-bold text-lg text-parchment-50 mt-1">
+              <h3 className="font-serif font-bold text-lg text-white mt-1">
                 {event.name}
               </h3>
               <div className="flex items-center space-x-3 text-xs text-parchment-300 mt-1">
@@ -56,7 +64,7 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
           {/* Key Participants */}
           {event.participants.length > 0 && (
             <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-              <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider mb-1.5 flex items-center gap-1.5">
+              <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider mb-1.5 flex items-center gap-1.5">
                 <Users className="w-4 h-4 text-gold" />
                 <span>Historical Key Figures & Participants</span>
               </h4>
@@ -72,7 +80,7 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
 
           {/* Description */}
           <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider mb-1.5">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider mb-1.5">
               Historical Context & Event Occurrence
             </h4>
             <p className="leading-relaxed text-parchment-200">
@@ -82,7 +90,7 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
 
           {/* Historical Significance */}
           <div className="p-3.5 rounded-xl bg-charcoal-950 border border-charcoal-700">
-            <h4 className="font-serif font-bold text-xs uppercase text-gold tracking-wider mb-1.5 flex items-center gap-1.5">
+            <h4 className="font-serif font-bold text-xs uppercase text-[#E6EAF0] tracking-wider mb-1.5 flex items-center gap-1.5">
               <Award className="w-4 h-4 text-gold" />
               <span>Civilizational Significance & Lasting Legacy</span>
             </h4>
@@ -113,6 +121,79 @@ export const EventDetailModal: React.FC<EventDetailModalProps> = ({
                   );
                 })}
               </div>
+            </div>
+          )}
+
+          {/* Related Rulers & Wars */}
+          {((event.rulerIds && event.rulerIds.length > 0) ||
+            (event.relatedWarIds && event.relatedWarIds.length > 0)) && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              {event.rulerIds && event.rulerIds.length > 0 && onOpenRuler && (
+                <div>
+                  <div className="text-[10px] uppercase font-serif text-parchment-400 font-bold mb-1">
+                    Connected Rulers
+                  </div>
+                  <div className="space-y-1">
+                    {event.rulerIds.map((rId) =>
+                      RULERS[rId] ? (
+                        <button
+                          key={rId}
+                          type="button"
+                          onClick={() => {
+                            onClose();
+                            onOpenRuler(rId);
+                          }}
+                          className="w-full p-2 rounded bg-charcoal-950 border border-charcoal-800 hover:border-gold/40 text-left text-xs flex items-center gap-1.5 text-amber-200"
+                        >
+                          <Crown className="w-3.5 h-3.5 text-gold shrink-0" />
+                          <span>{RULERS[rId].name}</span>
+                        </button>
+                      ) : null
+                    )}
+                  </div>
+                </div>
+              )}
+              {event.relatedWarIds && event.relatedWarIds.length > 0 && onOpenWar && (
+                <div>
+                  <div className="text-[10px] uppercase font-serif text-parchment-400 font-bold mb-1">
+                    Connected Conflicts
+                  </div>
+                  <div className="space-y-1">
+                    {event.relatedWarIds.map((wId) =>
+                      WARS[wId] ? (
+                        <button
+                          key={wId}
+                          type="button"
+                          onClick={() => {
+                            onClose();
+                            onOpenWar(wId);
+                          }}
+                          className="w-full p-2 rounded bg-charcoal-950 border border-charcoal-800 hover:border-red-400/40 text-left text-xs flex items-center gap-1.5 text-red-200"
+                        >
+                          <Swords className="w-3.5 h-3.5 text-red-400 shrink-0" />
+                          <span>{WARS[wId].name}</span>
+                        </button>
+                      ) : null
+                    )}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {onFocusLocation && event.coordinates && (
+            <div>
+              <button
+                type="button"
+                onClick={() => {
+                  onFocusLocation(event.year, event.coordinates!);
+                  onClose();
+                }}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-charcoal-800 hover:bg-charcoal-700 border border-gold/40 text-xs text-gold font-serif"
+              >
+                <Compass className="w-3.5 h-3.5" />
+                <span>Locate on Map &amp; Set {event.dateString}</span>
+              </button>
             </div>
           )}
 

@@ -30,7 +30,7 @@ export const LocationHistoryModal: React.FC<LocationHistoryModalProps> = ({
               <MapPin className="w-5 h-5 text-gold" />
             </div>
             <div>
-              <h3 className="font-serif font-bold text-base sm:text-lg text-parchment-50">
+              <h3 className="font-serif font-bold text-base sm:text-lg text-white">
                 Territorial Lineage of Location
               </h3>
               <div className="text-xs text-parchment-400 mt-0.5">
@@ -55,7 +55,7 @@ export const LocationHistoryModal: React.FC<LocationHistoryModalProps> = ({
 
           {history.length === 0 ? (
             <div className="p-6 text-center rounded-xl bg-charcoal-950 border border-charcoal-800 text-xs text-parchment-400">
-              No formal state borders recorded for this exact location in the current demonstration GIS dataset. Pre-state or frontier territory.
+              No curated sovereign lineage record found at this exact coordinate. Click any Cliopatria territory polygon directly to inspect documented historical borders and provenance.
             </div>
           ) : (
             <div className="relative pl-6 space-y-4 before:content-[''] before:absolute before:left-2 before:top-2 before:bottom-2 before:w-[2px] before:bg-gold/30">

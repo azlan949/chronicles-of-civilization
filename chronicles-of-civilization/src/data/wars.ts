@@ -1,6 +1,61 @@
 import { War } from '../types';
 
 export const WARS: Record<string, War> = {
+  'greco_persian_wars': {
+    id: 'greco_persian_wars',
+    name: 'Greco-Persian Wars',
+    alternativeNames: ['Persian Wars'],
+    startDate: -498, // 499 BCE (Ionian Revolt)
+    endDate: -448,   // 449 BCE (Peace of Callias)
+    region: 'europe',
+    combatants: [
+      { polityId: 'achaemenid', side: 'side_a', role: 'primary_belligerent' },
+      { polityId: 'macedon', side: 'side_b', role: 'primary_belligerent' }
+    ],
+    commanders: [
+      { name: 'Darius I', polityId: 'achaemenid', side: 'side_a', rulerId: 'darius_i' },
+      { name: 'Xerxes I', polityId: 'achaemenid', side: 'side_a' },
+      { name: 'Miltiades', polityId: 'macedon', side: 'side_b' },
+      { name: 'Themistocles', polityId: 'macedon', side: 'side_b' }
+    ],
+    causes: [
+      {
+        category: 'political',
+        description: 'Athenian and Eretrian naval support for the Ionian Greek city-states rebelling against Achaemenid rule in Anatolia.'
+      },
+      {
+        category: 'territorial',
+        description: 'Achaemenid strategic aim to secure the Aegean frontier and bring mainland Greek poleis under Persian tribute.'
+      }
+    ],
+    phases: [
+      {
+        phase: 1,
+        title: 'First Persian Invasion & Marathon (492–490 BCE)',
+        startYear: -491,
+        endYear: -489,
+        description: 'Darius I dispatched Datis and Artaphernes across the Aegean; Athenian and Plataean hoplites decisively defeated the landing force at Marathon.'
+      },
+      {
+        phase: 2,
+        title: 'Second Persian Invasion & Greek Counteroffensive (480–449 BCE)',
+        startYear: -479,
+        endYear: -448,
+        description: 'Following Thermopylae, Greek victories at Salamis and Plataea ended Achaemenid expansion in mainland Greece.'
+      }
+    ],
+    turningPoints: [
+      'Battle of Marathon (490 BCE): Demonstrated that Greek hoplites could defeat an Achaemenid expeditionary army.',
+      'Battle of Salamis (480 BCE): Shattered the Persian invasion fleet.'
+    ],
+    outcome: 'Decisive coalition victory by Athens, Sparta, and allied Greek city-states; Ionian cities gained autonomy.',
+    consequences: 'Preserved independent Greek city-state institutions and ushered in the Classical Athenian Golden Age.',
+    battleIds: ['battle_marathon'],
+    sourceIds: ['cambridge_ancient_hist'],
+    casualtiesEstimated: 'Tens of thousands across land and naval campaigns (classical Greek figures remain approximate).',
+    casualtiesCertainty: 'Estimated; contemporary administrative archives from the Achaemenid side do not survive for battle totals.'
+  },
+
   'alexander_campaigns': {
     id: 'alexander_campaigns',
     name: 'Campaigns of Alexander the Great',
