@@ -5,6 +5,7 @@ import {
   loadRulerCoverageAudit,
 } from '../../services/historicalDataService';
 import { BattleCompletenessAudit, RulerCoverageAudit } from '../../types';
+import { resolveAssetUrl } from '../../utils/assetUrl';
 
 interface AboutDataModalProps {
   onClose: () => void;
@@ -50,7 +51,7 @@ export const AboutDataModal: React.FC<AboutDataModalProps> = ({ onClose }) => {
           {/* Carved Stone Relief Official Emblem Banner */}
           <div className="rounded-xl overflow-hidden border border-[#8f7141]/60 bg-[#120f0c] shadow-lg">
             <img
-              src="/images/chronicles-logo-banner.jpg"
+              src={resolveAssetUrl('/images/chronicles-logo-banner.jpg')}
               alt="Chronicles of Civilization engraved historical relief artwork showing ancient monuments, globe, compass, and hourglass"
               className="w-full max-h-52 object-cover object-center"
             />

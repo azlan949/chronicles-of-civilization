@@ -22,6 +22,7 @@ import {
   WikidataBattleRecord,
 } from '../../types';
 import { POLITIES } from '../../data/polities';
+import { resolveAssetUrl } from '../../utils/assetUrl';
 import {
   loadAwmcAqueductsCanalsGeoJson,
   loadAwmcRoadsGeoJson,
@@ -1700,7 +1701,7 @@ export const Earth3DGlobe: React.FC<Earth3DGlobeProps> = ({
       {(loadingTextures || loadingBorders) && (
         <div className="pointer-events-none absolute top-3 left-1/2 -translate-x-1/2 z-20 pl-1.5 pr-3.5 py-1 rounded-full bg-charcoal-950/95 border border-[#9a7b47]/60 text-[11px] font-serif text-[#e5d2ad] shadow-xl backdrop-blur-sm flex items-center gap-2">
           <img
-            src="/images/chronicles-emblem-128.jpg"
+            src={resolveAssetUrl('/images/chronicles-emblem-128.jpg')}
             alt=""
             className="w-5 h-5 rounded-full object-cover border border-[#8f7141]/70"
           />

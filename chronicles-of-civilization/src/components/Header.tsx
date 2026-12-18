@@ -17,6 +17,7 @@ import {
   HelpCircle,
 } from 'lucide-react';
 import { astroToYearString, getEraFromAstroYear, CHECKPOINT_YEARS } from '../utils/dateUtils';
+import { resolveAssetUrl } from '../utils/assetUrl';
 import {
   ExtendedSearchCatalog,
   globalSearch,
@@ -209,7 +210,7 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="flex items-center space-x-2.5 shrink-0">
         <div className="w-9 h-9 rounded-full border border-[#8f7141]/80 bg-[#14110e] overflow-hidden shadow-md shrink-0">
           <img
-            src="/images/chronicles-emblem-128.jpg"
+            src={resolveAssetUrl('/images/chronicles-emblem-128.jpg')}
             alt="Chronicles of Civilization Carved Globe and Compass Emblem"
             className="w-full h-full object-cover"
           />

@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useCallback } from 'react';
 import { ChevronLeft, ChevronRight, X, Compass, Sparkles } from 'lucide-react';
+import { resolveAssetUrl } from '../../utils/assetUrl';
 
 export interface TourStep {
   id: string;
@@ -88,7 +89,7 @@ const TourThumbnail: React.FC<{ kind: TourStep['previewKind'] }> = ({ kind }) =>
       return (
         <div className="w-20 h-14 rounded-lg overflow-hidden border border-amber-700/60 bg-charcoal-950 shrink-0 relative">
           <img
-            src="/images/chronicles-logo-banner.jpg"
+            src={resolveAssetUrl('/images/chronicles-logo-banner.jpg')}
             alt="Ancient Civilizations Preview"
             className="w-full h-full object-cover"
           />

@@ -32,6 +32,7 @@ import {
 } from '../../services/historicalDataService';
 import { getGeoPolygonCentroid, getGeoPolygonSampleAnchors } from '../../utils/sphericalGeometry';
 import { astroToYearString } from '../../utils/dateUtils';
+import { resolveAssetUrl } from '../../utils/assetUrl';
 import type { AncientCivGlobePin } from './Earth3DGlobe';
 import { PolityFlagEmblem } from '../common/PolityFlagEmblem';
 
@@ -196,7 +197,7 @@ function buildBaseStyle(theme: AtlasBasemapTheme): maplibregl.StyleSpecification
       },
       'ne-land': {
         type: 'geojson',
-        data: '/data/basemap/ne_50m_land.geojson',
+        data: resolveAssetUrl('/data/basemap/ne_50m_land.geojson'),
         maxzoom: 12,
         tolerance: 0.4,
         buffer: 128,
@@ -204,14 +205,14 @@ function buildBaseStyle(theme: AtlasBasemapTheme): maplibregl.StyleSpecification
       },
       'ne-lakes': {
         type: 'geojson',
-        data: '/data/basemap/ne_50m_lakes.geojson',
+        data: resolveAssetUrl('/data/basemap/ne_50m_lakes.geojson'),
         maxzoom: 12,
         tolerance: 0.4,
         buffer: 128,
       },
       'ne-rivers': {
         type: 'geojson',
-        data: '/data/basemap/ne_50m_rivers.geojson',
+        data: resolveAssetUrl('/data/basemap/ne_50m_rivers.geojson'),
         maxzoom: 12,
         tolerance: 0.4,
         buffer: 128,

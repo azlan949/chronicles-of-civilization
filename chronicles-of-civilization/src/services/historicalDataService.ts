@@ -18,6 +18,7 @@ import {
   SupplementalEventRecord,
   WikidataBattleRecord,
 } from '../types';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 export interface BattleCommanderLink {
   commanderName: string;
@@ -93,9 +94,10 @@ let rulerCoverageAuditPromise: Promise<RulerCoverageAudit | null> | null = null;
 let ancientCivilizationsPromise: Promise<AncientCivilization[]> | null = null;
 
 async function fetchJson<T>(url: string): Promise<T> {
-  const res = await fetch(url);
+  const resolvedUrl = resolveAssetUrl(url);
+  const res = await fetch(resolvedUrl);
   if (!res.ok) {
-    throw new Error(`Failed to fetch ${url} (HTTP ${res.status})`);
+    throw new Error(`Failed to fetch ${resolvedUrl} (HTTP ${res.status})`);
   }
   return res.json() as Promise<T>;
 }

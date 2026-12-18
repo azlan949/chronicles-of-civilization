@@ -52,5 +52,6 @@ VITE_WARZONE_SERVER_URL=https://warzone-server.your-domain.com
 
 Because browser-only static hosting (GitHub Pages / Vercel static CDN) cannot run stateful WebSocket game rooms, deploy `warzone-server/` to a persistent Node.js host supporting WebSockets (`wss://`):
 - Recommended hosts: **Fly.io**, **Railway**, **Render**, or a **VPS + Nginx/Caddy reverse proxy** (`Upgrade: websocket`).
-- Configure `ALLOWED_ORIGIN` strictly to your deployed frontend origin.
+- Configure `ALLOWED_ORIGIN` strictly to your deployed frontend origin (for the GitHub Pages site at `https://azlan949.github.io/chronicles-of-civilization/`, set `ALLOWED_ORIGIN=https://azlan949.github.io` — CORS origins omit the repository subpath).
+- Set `VITE_WARZONE_SERVER_URL` to your deployed backend URL (e.g. `https://warzone-server.your-domain.com`) before building the frontend, or enter the server URL directly inside **War Zone → Online Warfare 1v1**. Single-player War Zone modes (**Historical War Archive**, **Historical War Replay**, and **Strategy Sandbox**) operate completely client-side and do not require `warzone-server`.
 - Build and run with `npm run build && npm start` (listens on `process.env.PORT`).

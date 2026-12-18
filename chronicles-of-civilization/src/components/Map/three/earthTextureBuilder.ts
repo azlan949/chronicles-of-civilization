@@ -3,6 +3,7 @@ import {
   EarthTextureBundle,
   getOrCreateCachedEarthBundle,
 } from '../../../services/threeAssetRegistry';
+import { resolveAssetUrl } from '../../../utils/assetUrl';
 
 export type GlobeTheme = 'parchment' | 'dark' | 'sepia';
 export type GlobeTextureDetail = 'high' | 'medium' | 'low';
@@ -48,11 +49,11 @@ function loadImageSafe(url: string): Promise<HTMLImageElement | null> {
 async function ensureNasaEarthAssets(): Promise<NasaImageAssets> {
   if (!nasaAssetsPromise) {
     nasaAssetsPromise = Promise.all([
-      loadImageSafe('/textures/earth/earth_atmos_2048.jpg'),
-      loadImageSafe('/textures/earth/earth_normal_2048.jpg'),
-      loadImageSafe('/textures/earth/earth-topology.png'),
-      loadImageSafe('/textures/earth/earth_specular_2048.jpg'),
-      loadImageSafe('/textures/earth/earth_clouds_1024.png'),
+      loadImageSafe(resolveAssetUrl('/textures/earth/earth_atmos_2048.jpg')),
+      loadImageSafe(resolveAssetUrl('/textures/earth/earth_normal_2048.jpg')),
+      loadImageSafe(resolveAssetUrl('/textures/earth/earth-topology.png')),
+      loadImageSafe(resolveAssetUrl('/textures/earth/earth_specular_2048.jpg')),
+      loadImageSafe(resolveAssetUrl('/textures/earth/earth_clouds_1024.png')),
     ]).then(([atmos, normal, topology, specular, clouds]) => ({
       atmos,
       normal,
@@ -68,9 +69,9 @@ async function ensureNaturalEarthHydroData(needLandFallback: boolean): Promise<v
   if (cachedLakesGeoJson && cachedRiversGeoJson && (!needLandFallback || cachedLandGeoJson)) return;
   if (!basemapLoadPromise) {
     basemapLoadPromise = Promise.all([
-      needLandFallback ? fetch('/data/basemap/ne_50m_land.geojson').then((r) => (r.ok ? r.json() : null)) : Promise.resolve(null),
-      fetch('/data/basemap/ne_50m_lakes.geojson').then((r) => (r.ok ? r.json() : null)),
-      fetch('/data/basemap/ne_50m_rivers.geojson').then((r) => (r.ok ? r.json() : null)),
+      needLandFallback ? fetch(resolveAssetUrl('/data/basemap/ne_50m_land.geojson')).then((r) => (r.ok ? r.json() : null)) : Promise.resolve(null),
+      fetch(resolveAssetUrl('/data/basemap/ne_50m_lakes.geojson')).then((r) => (r.ok ? r.json() : null)),
+      fetch(resolveAssetUrl('/data/basemap/ne_50m_rivers.geojson')).then((r) => (r.ok ? r.json() : null)),
     ])
       .then(([land, lakes, rivers]) => {
         if (land) cachedLandGeoJson = land;
@@ -84,7 +85,7 @@ async function ensureNaturalEarthHydroData(needLandFallback: boolean): Promise<v
   await basemapLoadPromise;
   if (needLandFallback && !cachedLandGeoJson) {
     try {
-      const r = await fetch('/data/basemap/ne_50m_land.geojson');
+      const r = await fetch(resolveAssetUrl('/data/basemap/ne_50m_land.geojson'));
       if (r.ok) cachedLandGeoJson = await r.json();
     } catch {}
   }
