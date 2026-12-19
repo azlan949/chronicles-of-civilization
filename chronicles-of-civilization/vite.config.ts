@@ -1,13 +1,18 @@
+
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// https://vitejs.dev/config/
 export default defineConfig({
-  base: '/chronicles-of-civilization/',
+  base: process.env.GITHUB_ACTIONS === 'true'
+    ? '/chronicles-of-civilization/'
+    : '/',
+
   plugins: [react()],
+
   optimizeDeps: {
     exclude: ['maplibre-gl'],
   },
+
   server: {
     port: 5173,
     host: true,
