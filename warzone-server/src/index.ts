@@ -49,6 +49,7 @@ const gameServer = new Server({
 
 gameServer.define('warzone_battle', WarZoneRoom);
 
-httpServer.listen(PORT, () => {
+httpServer.listen(PORT, '0.0.0.0', () => {
   console.log(`⚔️ Chronicles War Zone Colyseus server listening on ws://localhost:${PORT}`);
 });
+
