@@ -1,2 +1,3 @@
-# chronicles-of-civilization
-Historical empire maps, timelines, rulers and battles
+﻿# Chronicles of Civilization
+
+Historical empire maps, timelines, rulers, and battles.
