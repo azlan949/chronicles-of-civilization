@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { Header } from './components/Header';
 import { HistoricalSidebar } from './components/Sidebar/HistoricalSidebar';
 import { HistoricalMap, AtlasBasemapTheme } from './components/Map/HistoricalMap';
-import { GoogleHistoricalMap } from './components/Map/GoogleHistoricalMap';
 import { Earth3DGlobe, GlobeQuality } from './components/Map/Earth3DGlobe';
 import { useSynchronizedHistoricalClock } from './services/historicalClock';
 import { HistoricalTimeline } from './components/Timeline/HistoricalTimeline';
@@ -27,8 +26,6 @@ import {
   TOUR_DISMISSED_KEY,
 } from './components/Tour/ContextualDiscoveryTour';
 import { WarZoneModal } from './components/WarZone/WarZoneModal';
-import { GoogleApiSettingsModal } from './components/Panels/GoogleApiSettingsModal';
-import { getGoogleMapsApiKey, saveGoogleMapsApiKey } from './config/googleMaps';
 import {
   getHistoricalSnapshot,
   getLocationHistory,
@@ -201,16 +198,11 @@ export function App() {
     }
   });
 
-  // Map Engine ('globe3d' Primary Three.js Earth | 'atlas' 2D MapLibre | 'google' Secondary)
-  const [mapEngine, setMapEngine] = useState<'globe3d' | 'atlas' | 'google'>('globe3d');
+  // Map Engine ('globe3d' Primary Three.js Earth | 'atlas' 2D MapLibre)
+  const [mapEngine, setMapEngine] = useState<'globe3d' | 'atlas'>('globe3d');
   const [globeQuality, setGlobeQuality] = useState<GlobeQuality>(() =>
     typeof window !== 'undefined' && window.innerWidth < 768 ? 'low' : 'medium'
   );
-  const [googleApiKey, setGoogleApiKey] = useState<string>(getGoogleMapsApiKey);
-  const [googleMapType, setGoogleMapType] = useState<
-    'satellite' | 'terrain' | 'dark_roadmap' | 'hybrid'
-  >('satellite');
-  const [isGoogleSettingsOpen, setIsGoogleSettingsOpen] = useState(false);
 
   const [isWatchingLifespan, setIsWatchingLifespan] = useState(false);
   const clock = useSynchronizedHistoricalClock(currentYear, setCurrentYear, -3400, 2024);
@@ -558,7 +550,6 @@ export function App() {
         onFlyTo={handleFlyTo}
         mapEngine={mapEngine}
         onSelectMapEngine={setMapEngine}
-        onOpenGoogleSettings={() => setIsGoogleSettingsOpen(true)}
         atlasTheme={atlasTheme}
         onSelectAtlasTheme={setAtlasTheme}
       />
@@ -618,7 +609,7 @@ export function App() {
           dynastiesIndex={dynastiesIndex}
         />
 
-        {/* Center: Interactive Historical Map (3D Three.js Earth | 2D ChronoAtlas | Google) */}
+        {/* Center: Interactive Historical Map (3D Three.js Earth | 2D ChronoAtlas) */}
         <main
           className="flex-1 h-full relative overflow-hidden z-0 isolate min-w-0"
           onMouseLeave={handleLeaveTerritory}
@@ -648,23 +639,6 @@ export function App() {
               onMapClickCoordinates={handleMapLocationClick}
               onSnapshotStatus={setSnapshotStatus}
               onSwitchTo2DAtlas={() => setMapEngine('atlas')}
-            />
-          ) : mapEngine === 'google' ? (
-            <GoogleHistoricalMap
-              snapshot={snapshot}
-              activeLayers={activeLayers}
-              selectedEntityId={selectedEntity?.id}
-              flyToCoords={flyToCoords}
-              googleApiKey={googleApiKey}
-              googleMapType={googleMapType}
-              onOpenGoogleSettings={() => setIsGoogleSettingsOpen(true)}
-              onHoverTerritory={handleHoverTerritory}
-              onLeaveTerritory={handleLeaveTerritory}
-              onSelectTerritory={(polity: Polity) => setSelectedEntity(polity)}
-              onSelectBattle={(battle: Battle) => setSelectedBattle(battle)}
-              onSelectEvent={(event: HistoricalEvent) => setSelectedEvent(event)}
-              onSelectCapital={(cap: CapitalCity) => setSelectedCapital(cap)}
-              onMapClickCoordinates={handleMapLocationClick}
             />
           ) : (
             <HistoricalMap
@@ -1163,28 +1137,6 @@ export function App() {
         onClose={() => setIsTourOpen(false)}
       />
 
-      {isGoogleSettingsOpen && (
-        <GoogleApiSettingsModal
-          currentKey={googleApiKey}
-          mapEngine={mapEngine}
-          googleMapType={googleMapType}
-          onSaveKey={(key) => {
-            const trimmedKey = key.trim();
-            setGoogleApiKey(trimmedKey);
-            saveGoogleMapsApiKey(trimmedKey);
-            if (trimmedKey) setMapEngine('google');
-          }}
-          onSelectMapEngine={(engine) => {
-            if (engine === 'google' && (!googleApiKey || googleApiKey.trim() === '')) {
-              setIsGoogleSettingsOpen(true);
-              return;
-            }
-            setMapEngine(engine);
-          }}
-          onSelectGoogleMapType={setGoogleMapType}
-          onClose={() => setIsGoogleSettingsOpen(false)}
-        />
-      )}
     </div>
   );
 }

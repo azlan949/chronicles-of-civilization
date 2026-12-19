@@ -92,25 +92,3 @@
 .gold-border-glow {
   box-shadow: 0 0 10px rgba(212, 175, 55, 0.25), inset 0 0 10px rgba(212, 175, 55, 0.05);
 }
-
-/* Google Maps containment */
-.google-map-host {
-  position: relative;
-  isolation: isolate;
-  contain: layout paint;
-}
-
-.google-map-host > .gm-style {
-  position: absolute !important;
-  inset: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
-  z-index: 0 !important;
-}
-
-.google-map-host .gm-style-mtc,
-.google-map-host .gm-bundled-control,
-.google-map-host .gm-control-active,
-.google-map-host .gm-fullscreen-control {
-  z-index: 10 !important;
-}

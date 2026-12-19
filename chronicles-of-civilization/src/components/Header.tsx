@@ -58,9 +58,8 @@ interface HeaderProps {
   onStartTour?: () => void;
   onOpenAboutData: () => void;
   onFlyTo: (coords: [number, number], zoom?: number) => void;
-  mapEngine: 'globe3d' | 'atlas' | 'google';
-  onSelectMapEngine?: (engine: 'globe3d' | 'atlas' | 'google') => void;
-  onOpenGoogleSettings: () => void;
+  mapEngine: 'globe3d' | 'atlas';
+  onSelectMapEngine?: (engine: 'globe3d' | 'atlas') => void;
   atlasTheme: AtlasBasemapTheme;
   onSelectAtlasTheme: (theme: AtlasBasemapTheme) => void;
 }
@@ -91,7 +90,6 @@ export const Header: React.FC<HeaderProps> = ({
   onFlyTo,
   mapEngine,
   onSelectMapEngine,
-  onOpenGoogleSettings,
   atlasTheme,
   onSelectAtlasTheme,
 }) => {
@@ -531,18 +529,8 @@ export const Header: React.FC<HeaderProps> = ({
 
               <div className="mt-3 pt-2 border-t border-charcoal-700 flex items-center justify-between">
                 <span className="text-[10px] text-parchment-400">
-                  Engine: {mapEngine === 'globe3d' ? '3D Earth (Three.js)' : mapEngine === 'google' ? 'Google Maps' : '2D Atlas'}
+                  Engine: {mapEngine === 'globe3d' ? '3D Earth (Three.js)' : '2D Atlas'}
                 </span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsLayersOpen(false);
-                    onOpenGoogleSettings();
-                  }}
-                  className="text-[10px] text-gold hover:underline font-serif"
-                >
-                  Configure Engine
-                </button>
               </div>
             </div>
           )}
